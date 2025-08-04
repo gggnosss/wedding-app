@@ -1,0 +1,40 @@
+@import "tailwindcss";
+
+:root {
+  --primary: #8B7355;
+  --secondary: #F7F5F3;
+  --accent: #2C3E50;
+  --sage: #9CAF88;
+  --cream: #F9F7F4;
+  --warm-gray: #D4CFC4;
+  --background: #FFFFFF;
+  --foreground: #2C3E50;
+  --muted: #F5F5F5;
+}
+
+@theme inline {
+  --color-primary: var(--primary);
+  --color-secondary: var(--secondary);
+  --color-accent: var(--accent);
+  --color-sage: var(--sage);
+  --color-cream: var(--cream);
+  --color-warm-gray: var(--warm-gray);
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-muted: var(--muted);
+}
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+  font-family: var(--font-lato), sans-serif;
+  line-height: 1.6;
+}
+
+.font-serif {
+  font-family: var(--font-playfair), serif;
+}
+
+.gradient-gold {
+  background: linear-gradient(135deg, #D4AF37 0%, #F4E4BC 100%);
+}
