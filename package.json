@@ -5,6 +5,7 @@
   "scripts": {
     "dev": "next dev --turbopack",
     "build": "next build",
+    "heroku-postbuild": "npm run-script build",
     "start": "next start",
     "lint": "next lint"
   },
