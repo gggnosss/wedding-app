@@ -61,25 +61,6 @@ interface Table {
 export default function SeatingPage() {
   const [selectedGuest, setSelectedGuest] = useState<Guest | null>(null);
 
-  // テーブルごとの淡い色設定
-  const tableColors: { [key: string]: { bg: string; border: string; text: string } } = {
-    'A': { bg: 'bg-red-100', border: 'border-red-300', text: 'text-red-800' },
-    'B': { bg: 'bg-blue-100', border: 'border-blue-300', text: 'text-blue-800' },
-    'C': { bg: 'bg-green-100', border: 'border-green-300', text: 'text-green-800' },
-    'D': { bg: 'bg-yellow-100', border: 'border-yellow-300', text: 'text-yellow-800' },
-    'E': { bg: 'bg-purple-100', border: 'border-purple-300', text: 'text-purple-800' },
-    'F': { bg: 'bg-pink-100', border: 'border-pink-300', text: 'text-pink-800' },
-    'G': { bg: 'bg-indigo-100', border: 'border-indigo-300', text: 'text-indigo-800' },
-    'H': { bg: 'bg-orange-100', border: 'border-orange-300', text: 'text-orange-800' },
-    'I': { bg: 'bg-teal-100', border: 'border-teal-300', text: 'text-teal-800' },
-    'J': { bg: 'bg-cyan-100', border: 'border-cyan-300', text: 'text-cyan-800' },
-    'K': { bg: 'bg-emerald-100', border: 'border-emerald-300', text: 'text-emerald-800' },
-    'L': { bg: 'bg-lime-100', border: 'border-lime-300', text: 'text-lime-800' },
-    'M': { bg: 'bg-rose-100', border: 'border-rose-300', text: 'text-rose-800' },
-    'N': { bg: 'bg-violet-100', border: 'border-violet-300', text: 'text-violet-800' },
-    'O': { bg: 'bg-amber-100', border: 'border-amber-300', text: 'text-amber-800' },
-    'P': { bg: 'bg-sky-100', border: 'border-sky-300', text: 'text-sky-800' },
-  };
 
   const mockGuests: Guest[] = [
     // テーブルA
