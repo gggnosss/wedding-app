@@ -15,9 +15,9 @@ export default function AboutPage() {
   const [activeProfile, setActiveProfile] = useState<'groom' | 'bride'>('groom');
 
   const groomProfile = {
-    name: 'Taro',
-    nameJa: '太郎',
-    mainPhoto: '/images/about/groom-main.png',
+    name: 'Hayato',
+    nameJa: '颯人',
+    mainPhoto: '/images/about/菅野様-124.jpg',
     favoriteThings: [
       {
         name: 'コーヒー',
@@ -47,9 +47,9 @@ export default function AboutPage() {
   };
 
   const brideProfile = {
-    name: 'Hanako',
-    nameJa: '花子',
-    mainPhoto: '/images/about/bride-main.png',
+    name: 'Eriko',
+    nameJa: '瑛理子',
+    mainPhoto: '/images/about/菅野様-142.jpg',
     favoriteThings: [
       {
         name: 'ヨガ',
@@ -136,7 +136,7 @@ export default function AboutPage() {
                   : 'text-accent hover:bg-gray-50'
               }`}
             >
-              新郎 Taro
+              新郎 Hayato
             </button>
             <button
               onClick={() => setActiveProfile('bride')}
@@ -146,7 +146,7 @@ export default function AboutPage() {
                   : 'text-accent hover:bg-gray-50'
               }`}
             >
-              新婦 Hanako
+              新婦 Eriko
             </button>
           </div>
         </motion.div>

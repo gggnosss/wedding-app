@@ -63,153 +63,131 @@ export default function SeatingPage() {
 
   const mockGuests: Guest[] = [
     // テーブルA
-    { id: 'A1', name: '柴田 修平 様', nameEn: 'Shuhei Shibata', relationship: '新郎上司', table: 'A', avatar: '/images/seating/guest-1.png', description: '新郎の直属の上司' },
-    { id: 'A2', name: '飯田 英之介 様', nameEn: 'Einosuke Iida', relationship: '新郎上司', table: 'A', avatar: '/images/seating/guest-2.png', description: '新郎の部長' },
-    { id: 'A3', name: '大牟禮 ゆう（仮） 様', nameEn: 'Yu Omure', relationship: '新郎上司', table: 'A', avatar: '/images/seating/guest-3.png', description: '新郎の先輩' },
-    { id: 'A4', name: '瀬尾 政隆 様', nameEn: 'Masataka Seo', relationship: '新郎上司', table: 'A', avatar: '/images/seating/guest-4.png', description: '新郎の課長' },
-    { id: 'A5', name: '山崎 たける（仮） 様', nameEn: 'Takeru Yamazaki', relationship: '新郎上司', table: 'A', avatar: '/images/seating/guest-5.png', description: '新郎のマネージャー' },
-    { id: 'A6', name: '山本 りんな（仮） 様', nameEn: 'Rinna Yamamoto', relationship: '新郎上司', table: 'A', avatar: '/images/seating/guest-6.png', description: '新郎の同僚' },
+    { id: 'A1', name: '柴田 修平 様',     nameEn: 'Shuhei Shibata',  relationship: '新郎友人', table: 'A', avatar: '/images/seating/guest-1.png', description: 'IBM' },
+    { id: 'A2', name: '飯田 英之介 様',   nameEn: 'Einosuke Iida',   relationship: '新郎友人', table: 'A', avatar: '/images/seating/guest-2.png', description: 'IBM' },
+    { id: 'A3', name: '大牟禮 ゆう仮 様', nameEn: 'Yu Omure',        relationship: '新郎友人', table: 'A', avatar: '/images/seating/guest-3.png', description: 'IBM' },
+    { id: 'A4', name: '瀬尾 政隆 様',     nameEn: 'Masataka Seo',    relationship: '新郎友人', table: 'A', avatar: '/images/seating/guest-4.png', description: 'IBM' },
+    { id: 'A5', name: '山崎 たける仮 様', nameEn: 'Takeru Yamazaki', relationship: '新郎友人', table: 'A', avatar: '/images/seating/guest-5.png', description: 'IBM' },
+    { id: 'A6', name: '山本 りんな仮 様', nameEn: 'Rinna Yamamoto',  relationship: '新郎友人', table: 'A', avatar: '/images/seating/guest-6.png', description: 'IBM' },
 
     // テーブルB
-    { id: 'B1', name: '平塚 啓太（仮） 様', nameEn: 'Keita Hiratsuka', relationship: '新婦上司', table: 'B', avatar: '/images/seating/guest-8.png', description: '新婦の上司' },
-    { id: 'B2', name: '丸田 薫平 様', nameEn: 'Kumpei Maruta', relationship: '新婦上司', table: 'B', avatar: '/images/seating/guest-9.png', description: '新婦の部長' },
-    { id: 'B3', name: '中江 寛大 様', nameEn: 'Kanta Nakae', relationship: '新婦上司', table: 'B', avatar: '/images/seating/guest-10.png', description: '新婦の先輩' },
-    { id: 'B4', name: '勝又 穰太郎 様', nameEn: 'Jotaro Katsumata', relationship: '新婦上司', table: 'B', avatar: '/images/seating/guest-1.png', description: '新婦のマネージャー' },
-    { id: 'B5', name: '井上 貫太郎 様', nameEn: 'Kantaro Inoue', relationship: '新婦上司', table: 'B', avatar: '/images/seating/guest-2.png', description: '新婦の同僚' },
-    { id: 'B6', name: '橳島 拓朗（仮） 様', nameEn: 'Takuro Nudejima', relationship: '新婦上司', table: 'B', avatar: '/images/seating/guest-3.png', description: '新婦の課長' },
+    { id: 'B1', name: '平塚 啓太仮 様', nameEn: 'Keita Hiratsuka',  relationship: '新郎友人', table: 'B', avatar: '/images/seating/guest-8.png',  description: 'IBM' },
+    { id: 'B2', name: '丸田 薫平 様',   nameEn: 'Kumpei Maruta',    relationship: '新郎友人', table: 'B', avatar: '/images/seating/guest-9.png',  description: 'IBM' },
+    { id: 'B3', name: '中江 寛大 様',   nameEn: 'Kanta Nakae',      relationship: '新郎友人', table: 'B', avatar: '/images/seating/guest-10.png', description: 'IBM' },
+    { id: 'B4', name: '勝又 穰太郎 様', nameEn: 'Jotaro Katsumata', relationship: '新郎友人', table: 'B', avatar: '/images/seating/guest-1.png',  description: 'IBM' },
+    { id: 'B5', name: '橳島 拓朗仮 様', nameEn: 'Takuro Nudejima',  relationship: '新郎友人', table: 'B', avatar: '/images/seating/guest-3.png',  description: 'IBM' },
 
     // テーブルC
-    { id: 'C1', name: '鈴木 丈浩様', nameEn: 'Takehiro Suzuki', relationship: '新郎友人', table: 'C', avatar: '/images/seating/guest-5.png', description: '大学時代の親友' },
-    { id: 'C2', name: '山下 樹様', nameEn: 'Tatsuki Yamashita', relationship: '新郎友人', table: 'C', avatar: '/images/seating/guest-6.png', description: '同じサークルの仲間' },
-    { id: 'C3', name: '萩原 貴利様', nameEn: 'Takatoshi Hagiwara', relationship: '新郎友人', table: 'C', avatar: '/images/seating/guest-7.png', description: '高校時代の友人' },
-    { id: 'C4', name: '小室 壮一朗様', nameEn: 'Soichiro Komuro', relationship: '新郎友人', table: 'C', avatar: '/images/seating/guest-8.png', description: '旅行仲間' },
-    { id: 'C5', name: '小笠原 世亜様', nameEn: 'Seia Ogasawara', relationship: '新郎友人', table: 'C', avatar: '/images/seating/guest-9.png', description: '部活の同期' },
-    { id: 'C6', name: '中村 健様', nameEn: 'Ken Nakamura', relationship: '新郎友人', table: 'C', avatar: '/images/seating/guest-10.png', description: '留学時代の友人' },
+    { id: 'C1', name: '西 ありか様',   nameEn: 'Arika Nishi',        relationship: '新婦友人', table: 'C', avatar: '/images/seating/guest-3.png', description: 'XXX' },
+    { id: 'C2', name: '西澤 遼平様',   nameEn: 'Ryohei Nishizawa',   relationship: '新婦友人', table: 'C', avatar: '/images/seating/guest-4.png', description: 'XXX' },
+    { id: 'C3', name: '松本 昌大様',   nameEn: 'Masahiro Matsumoto', relationship: '新婦友人', table: 'C', avatar: '/images/seating/guest-5.png', description: 'XXX' },
+    { id: 'C4', name: '若菜 ひかり様', nameEn: 'Hikari Wakana',      relationship: '新婦友人', table: 'C', avatar: '/images/seating/guest-6.png', description: 'XXX' },
+    { id: 'C5', name: '石井 裕敬様',   nameEn: 'Yasuaki Ishii',      relationship: '新婦友人', table: 'C', avatar: '/images/seating/guest-7.png', description: 'XXX' },
 
     // テーブルD
-    { id: 'D1', name: '江藤 彩乃様', nameEn: 'Ayano Eto', relationship: '新婦友人', table: 'D', avatar: '/images/seating/guest-2.png', description: '中学時代の親友' },
-    { id: 'D2', name: '佐々木 里桜様', nameEn: 'Rio Sasaki', relationship: '新婦友人', table: 'D', avatar: '/images/seating/guest-3.png', description: 'アルバイト仲間' },
-    { id: 'D3', name: '黒沢 千佳様', nameEn: 'Chika Kurosawa', relationship: '新婦友人', table: 'D', avatar: '/images/seating/guest-4.png', description: 'ゲーム仲間' },
-    { id: 'D4', name: '佐藤 千奈様', nameEn: 'China Sato', relationship: '新婦友人', table: 'D', avatar: '/images/seating/guest-5.png', description: 'ダンス仲間' },
-    { id: 'D5', name: '寺嶋 美那様', nameEn: 'Mina Terajima', relationship: '新婦友人', table: 'D', avatar: '/images/seating/guest-6.png', description: 'スポーツ仲間' },
-    { id: 'D6', name: '斉木 知春様', nameEn: 'Chiharu Saiki', relationship: '新婦友人', table: 'D', avatar: '/images/seating/guest-7.png', description: '料理教室の友人' },
-    { id: 'D7', name: '寺嶋 美弥様', nameEn: 'Miya Terajima', relationship: '新婦友人', table: 'D', avatar: '/images/seating/guest-8.png', description: '映画仲間' },
+    { id: 'D1', name: '堀口 彩夏様',   nameEn: 'Ayaka Horiguchi', relationship: '新婦友人', table: 'D', avatar: '/images/seating/guest-2.png', description: 'XXX' },
+    { id: 'D2', name: '山本 若菜様',   nameEn: 'Wakana Yamamoto', relationship: '新婦友人', table: 'D', avatar: '/images/seating/guest-3.png', description: 'XXX' },
+    { id: 'D3', name: '菊地 悠斗様',   nameEn: 'Yuto Kikuchi',    relationship: '新婦友人', table: 'D', avatar: '/images/seating/guest-4.png', description: 'XXX' },
+    { id: 'D4', name: '菊地 奈々恵様', nameEn: 'Nanae Kikuchi',   relationship: '新婦友人', table: 'D', avatar: '/images/seating/guest-5.png', description: 'XXX' },
+    { id: 'D5', name: '川上 真子様',   nameEn: 'Mako Kawakami',   relationship: '新婦友人', table: 'D', avatar: '/images/seating/guest-6.png', description: 'XXX' },
+    { id: 'D6', name: '須田 夏子様',   nameEn: 'Natsuko Suda',    relationship: '新婦友人', table: 'D', avatar: '/images/seating/guest-7.png', description: 'XXX' },
 
     // テーブルE
-    { id: 'E1', name: '小関 吾津様', nameEn: 'Gotsu Koseki', relationship: '新郎友人', table: 'E', avatar: '/images/seating/guest-9.png', description: 'プロジェクトマネージャー' },
-    { id: 'E2', name: '寺嶋 美弥子様', nameEn: 'Miyako Terajima', relationship: '新郎友人', table: 'E', avatar: '/images/seating/guest-10.png', description: 'デザイナー' },
-    { id: 'E3', name: '斉木 知春様', nameEn: 'Chiharu Saiki', relationship: '新郎友人', table: 'E', avatar: '/images/seating/guest-1.png', description: 'エンジニア' },
-    { id: 'E4', name: '斉木 怜奈様', nameEn: 'Reina Saiki', relationship: '新郎友人', table: 'E', avatar: '/images/seating/guest-2.png', description: 'マーケティング' },
-    { id: 'E5', name: '斉木 怜奈様', nameEn: 'Reina Saiki', relationship: '新郎友人', table: 'E', avatar: '/images/seating/guest-3.png', description: 'セールス' },
-    { id: 'E6', name: '古井 美恵子様', nameEn: 'Mieko Furui', relationship: '新郎友人', table: 'E', avatar: '/images/seating/guest-4.png', description: '人事' },
-    { id: 'E7', name: '斉井 一央様', nameEn: 'Kazuo Saii', relationship: '新郎友人', table: 'E', avatar: '/images/seating/guest-5.png', description: '経理' },
+    { id: 'E1', name: '池原 悠哉様',    nameEn: 'Yuya Ikehara',    relationship: '新郎友人', table: 'E', avatar: '/images/seating/guest-9.png', description: 'RDL' },
+    { id: 'E2', name: '井上 貫太郎 様', nameEn: 'Kantaro Inoue',   relationship: '新郎友人', table: 'E', avatar: '/images/seating/guest-2.png', description: 'RDL' },
+    { id: 'E3', name: '内山 誠様',      nameEn: 'Makoto Uchiyama', relationship: '新郎友人', table: 'E', avatar: '/images/seating/guest-1.png', description: 'RDL' },
+    { id: 'E4', name: '森口 章太様',    nameEn: 'Shota Moriguchi', relationship: '新郎友人', table: 'E', avatar: '/images/seating/guest-2.png', description: 'RDL' },
+    { id: 'E5', name: '皆川 優穂様',    nameEn: 'Yuho Minakawa',   relationship: '新郎友人', table: 'E', avatar: '/images/seating/guest-3.png', description: 'RDL' },
+    { id: 'E6', name: '斉藤 美咲様',    nameEn: 'Misaki Saito',    relationship: '新郎友人', table: 'E', avatar: '/images/seating/guest-4.png', description: 'RDL' },
+    { id: 'E7', name: '岡本 紗和様',    nameEn: 'Sawa Okamoto',    relationship: '新郎友人', table: 'E', avatar: '/images/seating/guest-5.png', description: 'RDL' },
+    { id: 'E8', name: '小宗 創様',      nameEn: 'So Komune',       relationship: '新郎友人', table: 'E', avatar: '/images/seating/guest-5.png', description: 'RDL' },
 
     // テーブルF
-    { id: 'F1', name: '西村 陽介様', nameEn: 'Yosuke Nishimura', relationship: '新婦友人', table: 'F', avatar: '/images/seating/guest-6.png', description: 'ディレクター' },
-    { id: 'F2', name: '吉本 香奈様', nameEn: 'Kana Yoshimoto', relationship: '新婦友人', table: 'F', avatar: '/images/seating/guest-7.png', description: 'アナリスト' },
-    { id: 'F3', name: '竹村 春龍様', nameEn: 'Haruru Takemura', relationship: '新婦友人', table: 'F', avatar: '/images/seating/guest-8.png', description: 'UI/UXデザイナー' },
-    { id: 'F4', name: '中川 美織様', nameEn: 'Miori Nakagawa', relationship: '新婦友人', table: 'F', avatar: '/images/seating/guest-9.png', description: 'システムエンジニア' },
-    { id: 'F5', name: '藤井 菊帯様', nameEn: 'Kikutai Fujii', relationship: '新婦友人', table: 'F', avatar: '/images/seating/guest-10.png', description: 'プロダクトマネージャー' },
-    { id: 'F6', name: '中川 美織様', nameEn: 'Miori Nakagawa', relationship: '新婦友人', table: 'F', avatar: '/images/seating/guest-1.png', description: 'データサイエンティスト' },
-    { id: 'F7', name: '杉本 春花様', nameEn: 'Haruka Sugimoto', relationship: '新婦友人', table: 'F', avatar: '/images/seating/guest-2.png', description: '品質管理' },
+    { id: 'F1', name: '渡邊 拓樹 様',   nameEn: 'Hiroki Watanabe',   relationship: '新郎友人', table: 'F', avatar: '/images/seating/guest-1.png', description: '麻布' },
+    { id: 'F2', name: '渋谷 暁 様',     nameEn: 'Satoshi Shibuya',   relationship: '新郎友人', table: 'F', avatar: '/images/seating/guest-2.png', description: '麻布' },
+    { id: 'F3', name: '栗木 春綱 様',   nameEn: 'Harutsuna Kuriki',  relationship: '新郎友人', table: 'F', avatar: '/images/seating/guest-3.png', description: '麻布' },
+    { id: 'F4', name: '御代田 太一 様', nameEn: 'Taichi Miyoda',     relationship: '新郎友人', table: 'F', avatar: '/images/seating/guest-4.png', description: '麻布' },
+    { id: 'F5', name: '寄木 勝理 様',   nameEn: 'Masataka Yoriki',   relationship: '新郎友人', table: 'F', avatar: '/images/seating/guest-5.png', description: '麻布' },
+    { id: 'F6', name: '小林 弘明 様',   nameEn: 'Hiroaki Kobayashi', relationship: '新郎友人', table: 'F', avatar: '/images/seating/guest-6.png', description: '麻布' },
 
     // テーブルG
-    { id: 'G1', name: '中村 陽翔様', nameEn: 'Haruto Nakamura', relationship: '新郎友人', table: 'G', avatar: '/images/seating/guest-3.png', description: 'カメラ仲間' },
-    { id: 'G2', name: '藤井 菊帯様', nameEn: 'Kikutai Fujii', relationship: '新郎友人', table: 'G', avatar: '/images/seating/guest-4.png', description: 'ヨガ仲間' },
-    { id: 'G3', name: '中川 美織様', nameEn: 'Miori Nakagawa', relationship: '新郎友人', table: 'G', avatar: '/images/seating/guest-5.png', description: '登山仲間' },
-    { id: 'G4', name: '杉本 知香様', nameEn: 'Chika Sugimoto', relationship: '新郎友人', table: 'G', avatar: '/images/seating/guest-6.png', description: '読書会の友人' },
-    { id: 'G5', name: '杉本 葉子様', nameEn: 'Yoko Sugimoto', relationship: '新郎友人', table: 'G', avatar: '/images/seating/guest-7.png', description: 'ゴルフ仲間' },
-    { id: 'G6', name: '斉藤 知香様', nameEn: 'Chika Saito', relationship: '新郎友人', table: 'G', avatar: '/images/seating/guest-8.png', description: 'テニス仲間' },
-    { id: 'G7', name: '斉藤 美子様', nameEn: 'Miko Saito', relationship: '新郎友人', table: 'G', avatar: '/images/seating/guest-9.png', description: 'ランニング仲間' },
-    { id: 'G8', name: '田中 大輔様', nameEn: 'Daisuke Tanaka', relationship: '新郎友人', table: 'G', avatar: '/images/seating/guest-10.png', description: '職場の同僚' },
+    { id: 'G1', name: '鈴木 丈浩様',   nameEn: 'Takehiro Suzuki',    relationship: '新郎友人', table: 'G', avatar: '/images/seating/guest-5.png', description: '麻布' },
+    { id: 'G2', name: '山下 樹様',     nameEn: 'Tatsuki Yamashita',  relationship: '新郎友人', table: 'G', avatar: '/images/seating/guest-6.png', description: '麻布' },
+    { id: 'G3', name: '萩原 貴利様',   nameEn: 'Takatoshi Hagiwara', relationship: '新郎友人', table: 'G', avatar: '/images/seating/guest-7.png', description: '麻布' },
+    { id: 'G4', name: '小室 壮一朗様', nameEn: 'Soichiro Komuro',    relationship: '新郎友人', table: 'G', avatar: '/images/seating/guest-8.png', description: '麻布' },
+    { id: 'G5', name: '小笠原 世亜様', nameEn: 'Seia Ogasawara',     relationship: '新郎友人', table: 'G', avatar: '/images/seating/guest-9.png', description: '麻布' },
+    { id: 'G6', name: '中村 健様',     nameEn: 'Ken Nakamura',       relationship: '新郎友人', table: 'G', avatar: '/images/seating/guest-1.png', description: '麻布' },
 
     // テーブルH
-    { id: 'H1', name: '渡邊 拓樹 様', nameEn: 'Hiroki Watanabe', relationship: '新郎友人', table: 'H', avatar: '/images/seating/guest-1.png', description: '大学の友人' },
-    { id: 'H2', name: '渋谷 暁 様', nameEn: 'Satoshi Shibuya', relationship: '新郎友人', table: 'H', avatar: '/images/seating/guest-2.png', description: 'サークル仲間' },
-    { id: 'H3', name: '栗木 春綱 様', nameEn: 'Harutsuna Kuriki', relationship: '新郎友人', table: 'H', avatar: '/images/seating/guest-3.png', description: '趣味仲間' },
-    { id: 'H4', name: '御代田 太一 様', nameEn: 'Taichi Miyoda', relationship: '新郎友人', table: 'H', avatar: '/images/seating/guest-4.png', description: '同期の友人' },
-    { id: 'H5', name: '寄木 勝理 様', nameEn: 'Masataka Yoriki', relationship: '新郎友人', table: 'H', avatar: '/images/seating/guest-5.png', description: '地元の友人' },
-    { id: 'H6', name: '小林 弘明 様', nameEn: 'Hiroaki Kobayashi', relationship: '新郎友人', table: 'H', avatar: '/images/seating/guest-6.png', description: '会社の同僚' },
+    { id: 'H1', name: '中村 未來様',   nameEn: 'Miku Nakamura',   relationship: '新婦友人', table: 'H', avatar: '/images/seating/guest-6.png', description: 'XXX' },
+    { id: 'H2', name: '重政 舞子様',   nameEn: 'Maiko Shigemasa', relationship: '新婦友人', table: 'H', avatar: '/images/seating/guest-7.png', description: 'XXX' },
+    { id: 'H3', name: '丸嵜 友梨子様', nameEn: 'Yuriko Marusaki', relationship: '新婦友人', table: 'H', avatar: '/images/seating/guest-8.png', description: 'XXX' },
+    { id: 'H4', name: '搗本 愛美様',   nameEn: 'Ami Tsukimoto',   relationship: '新婦友人', table: 'H', avatar: '/images/seating/guest-9.png', description: 'XXX' },
 
     // テーブルI
-    { id: 'I1', name: '渡辺 光一様', nameEn: 'Koichi Watanabe', relationship: '新婦友人', table: 'I', avatar: '/images/seating/guest-9.png', description: '高校の友人' },
-    { id: 'I2', name: '松本 由美様', nameEn: 'Yumi Matsumoto', relationship: '新婦友人', table: 'I', avatar: '/images/seating/guest-10.png', description: '職場の友人' },
-    { id: 'I3', name: '高橋 清様', nameEn: 'Kiyoshi Takahashi', relationship: '新婦友人', table: 'I', avatar: '/images/seating/guest-1.png', description: '趣味の友人' },
-    { id: 'I4', name: '中村 智子様', nameEn: 'Tomoko Nakamura', relationship: '新婦友人', table: 'I', avatar: '/images/seating/guest-2.png', description: '大学の友人' },
-    { id: 'I5', name: '林 和也様', nameEn: 'Kazuya Hayashi', relationship: '新婦友人', table: 'I', avatar: '/images/seating/guest-3.png', description: 'サークル仲間' },
-    { id: 'I6', name: '木村 明美様', nameEn: 'Akemi Kimura', relationship: '新婦友人', table: 'I', avatar: '/images/seating/guest-4.png', description: '同期の友人' },
-    { id: 'I7', name: '吉田 俊介様', nameEn: 'Shunsuke Yoshida', relationship: '新婦友人', table: 'I', avatar: '/images/seating/guest-5.png', description: '地元の友人' },
-    { id: 'I8', name: '安田 京子様', nameEn: 'Kyoko Yasuda', relationship: '新婦友人', table: 'I', avatar: '/images/seating/guest-6.png', description: '会社の同僚' },
+    { id: 'I1', name: '佐藤 由莉様', nameEn: 'Yuri Sato',     relationship: '新婦友人', table: 'I', avatar: '/images/seating/guest-9.png', description: 'XXX' },
+    { id: 'I2', name: '日高 杏梨様', nameEn: 'Anri Hidaka',   relationship: '新婦友人', table: 'I', avatar: '/images/seating/guest-1.png', description: 'XXX' },
+    { id: 'I3', name: '大川 詩穂様', nameEn: 'Shiho Okawa',   relationship: '新婦友人', table: 'I', avatar: '/images/seating/guest-1.png', description: 'XXX' },
+    { id: 'I4', name: '櫻井 美和様', nameEn: 'Miwa Sakurai',  relationship: '新婦友人', table: 'I', avatar: '/images/seating/guest-2.png', description: 'XXX' },
+    { id: 'I5', name: '添野 紘生様', nameEn: 'Hiroki Soeno',  relationship: '新婦友人', table: 'I', avatar: '/images/seating/guest-3.png', description: 'XXX' },
+    { id: 'I6', name: '前間 亮佑様', nameEn: 'Ryosuke Maema', relationship: '新婦友人', table: 'I', avatar: '/images/seating/guest-4.png', description: 'XXX' },
+    { id: 'I7', name: '大矢 純輝様', nameEn: 'Junki Ohya',    relationship: '新婦友人', table: 'I', avatar: '/images/seating/guest-5.png', description: 'XXX' },
 
     // テーブルJ
-    { id: 'J1', name: '藤田 雅彦様', nameEn: 'Masahiko Fujita', relationship: '新郎友人', table: 'J', avatar: '/images/seating/guest-7.png', description: '学生時代の友人' },
-    { id: 'J2', name: '橋本 沙織様', nameEn: 'Saori Hashimoto', relationship: '新郎友人', table: 'J', avatar: '/images/seating/guest-8.png', description: '部活の仲間' },
-    { id: 'J3', name: '岡本 徹様', nameEn: 'Toru Okamoto', relationship: '新郎友人', table: 'J', avatar: '/images/seating/guest-9.png', description: '高校の友人' },
-    { id: 'J4', name: '村田 千佳様', nameEn: 'Chika Murata', relationship: '新郎友人', table: 'J', avatar: '/images/seating/guest-10.png', description: '職場の友人' },
-    { id: 'J5', name: '清水 博様', nameEn: 'Hiroshi Shimizu', relationship: '新郎友人', table: 'J', avatar: '/images/seating/guest-1.png', description: '趣味の友人' },
-    { id: 'J6', name: '石井 愛様', nameEn: 'Ai Ishii', relationship: '新郎友人', table: 'J', avatar: '/images/seating/guest-2.png', description: '大学の友人' },
-    { id: 'J7', name: '西川 隆様', nameEn: 'Takashi Nishikawa', relationship: '新郎友人', table: 'J', avatar: '/images/seating/guest-3.png', description: 'サークル仲間' },
-    { id: 'J8', name: '前田 紀子様', nameEn: 'Noriko Maeda', relationship: '新郎友人', table: 'J', avatar: '/images/seating/guest-4.png', description: '同期の友人' },
+    { id: 'J1', name: '後藤 英里香様', nameEn: 'Erika Goto',       relationship: '新郎友人', table: 'J', avatar: '/images/seating/guest-7.png', description: 'XXX' },
+    { id: 'J2', name: '長坂 楓様',     nameEn: 'Kaede Nagasaka',   relationship: '新郎友人', table: 'J', avatar: '/images/seating/guest-8.png', description: 'XXX' },
+    { id: 'J3', name: '小島 東悟様',   nameEn: 'Togo Kojima',      relationship: '新郎友人', table: 'J', avatar: '/images/seating/guest-9.png', description: 'XXX' },
+    { id: 'J4', name: '齊藤 圭様',     nameEn: 'Kei Saito',        relationship: '新郎友人', table: 'J', avatar: '/images/seating/guest-1.png', description: 'XXX' },
+    { id: 'J5', name: '田丸 明照様',   nameEn: 'Yoshinori Tamaru', relationship: '新郎友人', table: 'J', avatar: '/images/seating/guest-2.png', description: 'XXX' },
+    { id: 'J6', name: '森 祐大様',     nameEn: 'Yudai Mori',       relationship: '新郎友人', table: 'J', avatar: '/images/seating/guest-3.png', description: 'XXX' },
 
     // テーブルK
-    { id: 'K1', name: '池田 修様', nameEn: 'Osamu Ikeda', relationship: '新婦友人', table: 'K', avatar: '/images/seating/guest-5.png', description: '地元の友人' },
-    { id: 'K2', name: '原田 香様', nameEn: 'Kaori Harada', relationship: '新婦友人', table: 'K', avatar: '/images/seating/guest-6.png', description: '会社の同僚' },
-    { id: 'K3', name: '谷口 一郎様', nameEn: 'Ichiro Taniguchi', relationship: '新婦友人', table: 'K', avatar: '/images/seating/guest-7.png', description: '学生時代の友人' },
-    { id: 'K4', name: '野口 美穂様', nameEn: 'Miho Noguchi', relationship: '新婦友人', table: 'K', avatar: '/images/seating/guest-8.png', description: '部活の仲間' },
-    { id: 'K5', name: '坂本 太郎様', nameEn: 'Taro Sakamoto', relationship: '新婦友人', table: 'K', avatar: '/images/seating/guest-9.png', description: '高校の友人' },
-    { id: 'K6', name: '内田 理恵様', nameEn: 'Rie Uchida', relationship: '新婦友人', table: 'K', avatar: '/images/seating/guest-10.png', description: '職場の友人' },
-    { id: 'K7', name: '宮本 健様', nameEn: 'Ken Miyamoto', relationship: '新婦友人', table: 'K', avatar: '/images/seating/guest-1.png', description: '趣味の友人' },
-    { id: 'K8', name: '久保 麻衣様', nameEn: 'Mai Kubo', relationship: '新婦友人', table: 'K', avatar: '/images/seating/guest-2.png', description: '大学の友人' },
+    { id: 'K1', name: '波多野 楓子様', nameEn: 'Fuko Hatano',   relationship: '新郎親族', table: 'K', avatar: '/images/seating/guest-5.png', description: '可愛い姪っ子' },
+    { id: 'K2', name: '波多野 卓磨様', nameEn: 'Takuma Hatano', relationship: '新郎親族', table: 'K', avatar: '/images/seating/guest-6.png', description: '人生の先輩' },
+    { id: 'K3', name: '波多野 桐子様', nameEn: 'Kiriko Hatano', relationship: '新郎家族', table: 'K', avatar: '/images/seating/guest-7.png', description: '姉' },
+    { id: 'K4', name: '菅野 恵子様',   nameEn: 'Keiko Sugano',  relationship: '新郎家族', table: 'K', avatar: '/images/seating/guest-8.png', description: '母' },
+    { id: 'K5', name: '菅野 幸夫様',   nameEn: 'Yukio Sugano',  relationship: '新郎家族', table: 'K', avatar: '/images/seating/guest-9.png', description: '父' },
 
     // テーブルL
-    { id: 'L1', name: '福田 勝様', nameEn: 'Masaru Fukuda', relationship: '新郎友人', table: 'L', avatar: '/images/seating/guest-3.png', description: 'サークル仲間' },
-    { id: 'L2', name: '大野 奈美様', nameEn: 'Nami Ono', relationship: '新郎友人', table: 'L', avatar: '/images/seating/guest-4.png', description: '同期の友人' },
-    { id: 'L3', name: '石川 光男様', nameEn: 'Mitsuo Ishikawa', relationship: '新郎友人', table: 'L', avatar: '/images/seating/guest-5.png', description: '地元の友人' },
-    { id: 'L4', name: '山本 涼子様', nameEn: 'Ryoko Yamamoto', relationship: '新郎友人', table: 'L', avatar: '/images/seating/guest-6.png', description: '会社の同僚' },
-    { id: 'L5', name: '井上 浩様', nameEn: 'Hiroshi Inoue', relationship: '新郎友人', table: 'L', avatar: '/images/seating/guest-7.png', description: '学生時代の友人' },
-    { id: 'L6', name: '森川 文子様', nameEn: 'Fumiko Morikawa', relationship: '新郎友人', table: 'L', avatar: '/images/seating/guest-8.png', description: '部活の仲間' },
-    { id: 'L7', name: '古川 孝様', nameEn: 'Takashi Furukawa', relationship: '新郎友人', table: 'L', avatar: '/images/seating/guest-9.png', description: '高校の友人' },
-    { id: 'L8', name: '横山 洋子様', nameEn: 'Yoko Yokoyama', relationship: '新郎友人', table: 'L', avatar: '/images/seating/guest-10.png', description: '職場の友人' },
-
+    { id: 'L1', name: 'ビタモン7',  nameEn: 'Manabu Sakurai', relationship: '新婦友人', table: 'L', avatar: '/images/seating/guest-9.png', description: 'XXX' },
+    { id: 'L2', name: 'ビタモン8',  nameEn: 'Naomi Sugiyama', relationship: '新婦友人', table: 'L', avatar: '/images/seating/guest-10.png', description: 'XXX' },
+    { id: 'L3', name: 'ビタモン9',  nameEn: 'Masashi Sekiguchi', relationship: '新婦友人', table: 'L', avatar: '/images/seating/guest-1.png', description: 'XXX' },
+    { id: 'L4', name: 'ビタモン10', nameEn: 'Sachiko Otsuka', relationship: '新婦友人', table: 'L', avatar: '/images/seating/guest-2.png', description: 'XXX' },
+    { id: 'L5', name: 'ビタモン11', nameEn: 'Ryo Mizuno', relationship: '新婦友人', table: 'L', avatar: '/images/seating/guest-3.png', description: 'XXX' },
+    { id: 'L6', name: 'ビタモン12', nameEn: 'Megumi Kaneko', relationship: '新婦友人', table: 'L', avatar: '/images/seating/guest-4.png', description: 'XXX' },
+ 
     // テーブルM
-    { id: 'M1', name: '平野 進様', nameEn: 'Susumu Hirano', relationship: '新婦友人', table: 'M', avatar: '/images/seating/guest-1.png', description: '趣味の友人' },
-    { id: 'M2', name: '松田 恵美様', nameEn: 'Emi Matsuda', relationship: '新婦友人', table: 'M', avatar: '/images/seating/guest-2.png', description: '大学の友人' },
-    { id: 'M3', name: '安田 正様', nameEn: 'Tadashi Yasuda', relationship: '新婦友人', table: 'M', avatar: '/images/seating/guest-3.png', description: 'サークル仲間' },
-    { id: 'M4', name: '堀 雅美様', nameEn: 'Masami Hori', relationship: '新婦友人', table: 'M', avatar: '/images/seating/guest-4.png', description: '同期の友人' },
-    { id: 'M5', name: '川口 隆志様', nameEn: 'Takashi Kawaguchi', relationship: '新婦友人', table: 'M', avatar: '/images/seating/guest-5.png', description: '地元の友人' },
-    { id: 'M6', name: '秋山 由香様', nameEn: 'Yuka Akiyama', relationship: '新婦友人', table: 'M', avatar: '/images/seating/guest-6.png', description: '会社の同僚' },
-    { id: 'M7', name: '永井 豊様', nameEn: 'Yutaka Nagai', relationship: '新婦友人', table: 'M', avatar: '/images/seating/guest-7.png', description: '学生時代の友人' },
-    { id: 'M8', name: '片山 真紀様', nameEn: 'Maki Katayama', relationship: '新婦友人', table: 'M', avatar: '/images/seating/guest-8.png', description: '部活の仲間' },
+    { id: 'M1', name: 'ビタモン1', nameEn: 'Susumu Hirano', relationship: '新婦友人', table: 'M', avatar: '/images/seating/guest-1.png', description: 'XXX' },
+    { id: 'M2', name: 'ビタモン2', nameEn: 'Emi Matsuda', relationship: '新婦友人', table: 'M', avatar: '/images/seating/guest-2.png', description: 'XXX' },
+    { id: 'M3', name: 'ビタモン3', nameEn: 'Tadashi Yasuda', relationship: '新婦友人', table: 'M', avatar: '/images/seating/guest-3.png', description: 'XXX' },
+    { id: 'M4', name: 'ビタモン4', nameEn: 'Masami Hori', relationship: '新婦友人', table: 'M', avatar: '/images/seating/guest-4.png', description: 'XXX' },
+    { id: 'M5', name: 'ビタモン5', nameEn: 'Takashi Kawaguchi', relationship: '新婦友人', table: 'M', avatar: '/images/seating/guest-5.png', description: 'XXX' },
+    { id: 'M6', name: 'ビタモン6', nameEn: 'Yuka Akiyama', relationship: '新婦友人', table: 'M', avatar: '/images/seating/guest-6.png', description: 'XXX' },
 
     // テーブルN
-    { id: 'N1', name: '桜井 学様', nameEn: 'Manabu Sakurai', relationship: '新郎友人', table: 'N', avatar: '/images/seating/guest-9.png', description: '高校の友人' },
-    { id: 'N2', name: '杉山 直美様', nameEn: 'Naomi Sugiyama', relationship: '新郎友人', table: 'N', avatar: '/images/seating/guest-10.png', description: '職場の友人' },
-    { id: 'N3', name: '関口 昌様', nameEn: 'Masashi Sekiguchi', relationship: '新郎友人', table: 'N', avatar: '/images/seating/guest-1.png', description: '趣味の友人' },
-    { id: 'N4', name: '大塚 幸子様', nameEn: 'Sachiko Otsuka', relationship: '新郎友人', table: 'N', avatar: '/images/seating/guest-2.png', description: '大学の友人' },
-    { id: 'N5', name: '水野 亮様', nameEn: 'Ryo Mizuno', relationship: '新郎友人', table: 'N', avatar: '/images/seating/guest-3.png', description: 'サークル仲間' },
-    { id: 'N6', name: '金子 恵様', nameEn: 'Megumi Kaneko', relationship: '新郎友人', table: 'N', avatar: '/images/seating/guest-4.png', description: '同期の友人' },
-    { id: 'N7', name: '近藤 雄一様', nameEn: 'Yuichi Kondo', relationship: '新郎友人', table: 'N', avatar: '/images/seating/guest-5.png', description: '地元の友人' },
-    { id: 'N8', name: '後藤 典子様', nameEn: 'Noriko Goto', relationship: '新郎友人', table: 'N', avatar: '/images/seating/guest-6.png', description: '会社の同僚' },
+    { id: 'N1', name: '専門A', nameEn: 'ー', relationship: '新婦友人', table: 'N', avatar: '/images/seating/guest-3.png', description: 'ー' },
+    { id: 'N2', name: '専門B', nameEn: 'ー', relationship: '新婦友人', table: 'N', avatar: '/images/seating/guest-4.png', description: 'ー' },
+    { id: 'N3', name: '専門C', nameEn: 'ー', relationship: '新婦友人', table: 'N', avatar: '/images/seating/guest-5.png', description: 'ー' },
+    { id: 'N4', name: '専門D', nameEn: 'ー', relationship: '新婦友人', table: 'N', avatar: '/images/seating/guest-6.png', description: 'ー' },
+    { id: 'N5', name: '鈴木 まりん様', nameEn: 'Marin Suzuki', relationship: '新婦友人', table: 'N', avatar: '/images/seating/guest-7.png', description: 'ー' },
+    { id: 'N6', name: '中山 りこ様', nameEn: 'Riko Nakayama', relationship: '新婦友人', table: 'N', avatar: '/images/seating/guest-8.png', description: 'ー' },
+    { id: 'N7', name: 'あやこ様', nameEn: 'Ayako', relationship: '新婦友人', table: 'N', avatar: '/images/seating/guest-8.png', description: 'ー' },
 
     // テーブルO
-    { id: 'O1', name: '小島 透様', nameEn: 'Toru Kojima', relationship: '新婦友人', table: 'O', avatar: '/images/seating/guest-7.png', description: '学生時代の友人' },
-    { id: 'O2', name: '上田 真由美様', nameEn: 'Mayumi Ueda', relationship: '新婦友人', table: 'O', avatar: '/images/seating/guest-8.png', description: '部活の仲間' },
-    { id: 'O3', name: '菊地 弘様', nameEn: 'Hiroshi Kikuchi', relationship: '新婦友人', table: 'O', avatar: '/images/seating/guest-9.png', description: '高校の友人' },
-    { id: 'O4', name: '竹内 美津子様', nameEn: 'Mitsuko Takeuchi', relationship: '新婦友人', table: 'O', avatar: '/images/seating/guest-10.png', description: '職場の友人' },
-    { id: 'O5', name: '山口 武様', nameEn: 'Takeshi Yamaguchi', relationship: '新婦友人', table: 'O', avatar: '/images/seating/guest-1.png', description: '趣味の友人' },
-    { id: 'O6', name: '飯田 順子様', nameEn: 'Junko Iida', relationship: '新婦友人', table: 'O', avatar: '/images/seating/guest-2.png', description: '大学の友人' },
-    { id: 'O7', name: '佐々木 信夫様', nameEn: 'Nobuo Sasaki', relationship: '新婦友人', table: 'O', avatar: '/images/seating/guest-3.png', description: 'サークル仲間' },
-    { id: 'O8', name: '中島 紀代様', nameEn: 'Kiyo Nakajima', relationship: '新婦友人', table: 'O', avatar: '/images/seating/guest-4.png', description: '同期の友人' },
+    { id: 'O1', name: '津田 実咲様',   nameEn: 'Misaki Tsuda',   relationship: '新婦親族', table: 'O', avatar: '/images/seating/guest-7.png', description: 'XXX' },
+    { id: 'O2', name: '津田 凌佑様',   nameEn: 'Ryosuke Tsuda',  relationship: '新婦親族', table: 'O', avatar: '/images/seating/guest-8.png', description: 'XXX' },
+    { id: 'O3', name: '津田 彩花里様', nameEn: 'Akari Tsuda',    relationship: '新婦親族', table: 'O', avatar: '/images/seating/guest-9.png', description: 'XXX' },
+    { id: 'O4', name: '津田 光茉里様', nameEn: 'Himari Tsuda',   relationship: '新婦親族', table: 'O', avatar: '/images/seating/guest-1.png', description: 'XXX' },
+    { id: 'O5', name: '津田 駿一様',   nameEn: 'Shunichi Tsuda', relationship: '新婦家族', table: 'O', avatar: '/images/seating/guest-1.png', description: 'XXX' },
+    { id: 'O6', name: '津田 あづさ様', nameEn: 'Azusa Tsuda',    relationship: '新婦親族', table: 'O', avatar: '/images/seating/guest-2.png', description: 'XXX' },
 
     // テーブルP
-    { id: 'P1', name: '野村 勉様', nameEn: 'Tsutomu Nomura', relationship: '新郎友人', table: 'P', avatar: '/images/seating/guest-5.png', description: '地元の友人' },
-    { id: 'P2', name: '河野 千春様', nameEn: 'Chiharu Kawano', relationship: '新郎友人', table: 'P', avatar: '/images/seating/guest-6.png', description: '会社の同僚' },
-    { id: 'P3', name: '岩田 明様', nameEn: 'Akira Iwata', relationship: '新郎友人', table: 'P', avatar: '/images/seating/guest-7.png', description: '学生時代の友人' },
-    { id: 'P4', name: '本田 智恵様', nameEn: 'Chie Honda', relationship: '新郎友人', table: 'P', avatar: '/images/seating/guest-8.png', description: '部活の仲間' },
-    { id: 'P5', name: '白石 純様', nameEn: 'Jun Shiraishi', relationship: '新郎友人', table: 'P', avatar: '/images/seating/guest-9.png', description: '高校の友人' },
-    { id: 'P6', name: '島田 悦子様', nameEn: 'Etsuko Shimada', relationship: '新郎友人', table: 'P', avatar: '/images/seating/guest-10.png', description: '職場の友人' },
-    { id: 'P7', name: '遠藤 健二様', nameEn: 'Kenji Endo', relationship: '新郎友人', table: 'P', avatar: '/images/seating/guest-1.png', description: '趣味の友人' },
-    { id: 'P8', name: '酒井 洋子様', nameEn: 'Yoko Sakai', relationship: '新郎友人', table: 'P', avatar: '/images/seating/guest-2.png', description: '大学の友人' },
+    { id: 'P1', name: '平井 義明様',   nameEn: 'Yoshiaki Hirai', relationship: '新婦親族', table: 'P', avatar: '/images/seating/guest-5.png', description: 'XXX' },
+    { id: 'P2', name: '平井 湖雪様',   nameEn: 'Koyuki Hirai',   relationship: '新婦親族', table: 'P', avatar: '/images/seating/guest-6.png', description: 'XXX' },
+    { id: 'P3', name: '平井 真莉恵様', nameEn: 'Marie Hirai',    relationship: '新婦家族', table: 'P', avatar: '/images/seating/guest-7.png', description: 'XXX' },
+    { id: 'P4', name: '平井 暁斗様',   nameEn: 'Akito Hirai',    relationship: '新婦親族', table: 'P', avatar: '/images/seating/guest-8.png', description: 'XXX' },
+    { id: 'P5', name: '津田 仁様',     nameEn: 'Hitoshi Tsuda',  relationship: '新婦家族', table: 'P', avatar: '/images/seating/guest-9.png', description: 'XXX' },
+    { id: 'P6', name: '津田 三恵子様', nameEn: 'Mieko Tsuda',    relationship: '新婦親族', table: 'P', avatar: '/images/seating/guest-10.png', description: 'XXX' },
   ];
 
   // 新郎新婦席データ
@@ -225,29 +203,29 @@ export default function SeatingPage() {
 
   // テーブル配置データ（画像2のレイアウト A-P 16テーブル）
   const tables: Table[] = [
-    // 上段 - A, B, E, F
+    // 上段 - A, B, C, D
     { id: 'A', name: 'テーブルA', guests: mockGuests.filter(g => g.table === 'A'), position: { x:  0, y: 20 } },
     { id: 'B', name: 'テーブルB', guests: mockGuests.filter(g => g.table === 'B'), position: { x: 20, y: 20 } },
-    { id: 'E', name: 'テーブルE', guests: mockGuests.filter(g => g.table === 'E'), position: { x: 68, y: 20 } },
-    { id: 'F', name: 'テーブルF', guests: mockGuests.filter(g => g.table === 'F'), position: { x: 88, y: 20 } },
+    { id: 'C', name: 'テーブルC', guests: mockGuests.filter(g => g.table === 'C'), position: { x: 68, y: 20 } },
+    { id: 'D', name: 'テーブルD', guests: mockGuests.filter(g => g.table === 'D'), position: { x: 88, y: 20 } },
     
-    // 2段目 - C, D
-    { id: 'C', name: 'テーブルC', guests: mockGuests.filter(g => g.table === 'C'), position: { x: 34, y: 35 } },
-    { id: 'D', name: 'テーブルD', guests: mockGuests.filter(g => g.table === 'D'), position: { x: 54, y: 35 } },
+    // 2段目 - G, H
+    { id: 'G', name: 'テーブルG', guests: mockGuests.filter(g => g.table === 'G'), position: { x: 34, y: 35 } },
+    { id: 'H', name: 'テーブルH', guests: mockGuests.filter(g => g.table === 'H'), position: { x: 54, y: 35 } },
     
-    // 3段目 - G, H, K, L
-    { id: 'G', name: 'テーブルG', guests: mockGuests.filter(g => g.table === 'G'), position: { x:  0, y: 50 } },
-    { id: 'H', name: 'テーブルH', guests: mockGuests.filter(g => g.table === 'H'), position: { x: 20, y: 50 } },
-    { id: 'K', name: 'テーブルK', guests: mockGuests.filter(g => g.table === 'K'), position: { x: 68, y: 50 } },
-    { id: 'L', name: 'テーブルL', guests: mockGuests.filter(g => g.table === 'L'), position: { x: 88, y: 50 } },
+    // 3段目 - E, F, I, J
+    { id: 'E', name: 'テーブルE', guests: mockGuests.filter(g => g.table === 'E'), position: { x:  0, y: 50 } },
+    { id: 'F', name: 'テーブルF', guests: mockGuests.filter(g => g.table === 'F'), position: { x: 20, y: 50 } },
+    { id: 'I', name: 'テーブルI', guests: mockGuests.filter(g => g.table === 'I'), position: { x: 68, y: 50 } },
+    { id: 'J', name: 'テーブルJ', guests: mockGuests.filter(g => g.table === 'J'), position: { x: 88, y: 50 } },
     
-    // 4段目 - I, J
-    { id: 'I', name: 'テーブルI', guests: mockGuests.filter(g => g.table === 'I'), position: { x: 34, y: 65 } },
-    { id: 'J', name: 'テーブルJ', guests: mockGuests.filter(g => g.table === 'J'), position: { x: 54, y: 65 } },
+    // 4段目 - M, N
+    { id: 'M', name: 'テーブルM', guests: mockGuests.filter(g => g.table === 'M'), position: { x: 34, y: 65 } },
+    { id: 'N', name: 'テーブルN', guests: mockGuests.filter(g => g.table === 'N'), position: { x: 54, y: 65 } },
     
-    // 5段目 - M, N, O, P
-    { id: 'M', name: 'テーブルM', guests: mockGuests.filter(g => g.table === 'M'), position: { x:  0, y: 80 } },
-    { id: 'N', name: 'テーブルN', guests: mockGuests.filter(g => g.table === 'N'), position: { x: 20, y: 80 } },
+    // 5段目 - K, L, O, P
+    { id: 'K', name: 'テーブルK', guests: mockGuests.filter(g => g.table === 'K'), position: { x:  0, y: 80 } },
+    { id: 'L', name: 'テーブルL', guests: mockGuests.filter(g => g.table === 'L'), position: { x: 20, y: 80 } },
     { id: 'O', name: 'テーブルO', guests: mockGuests.filter(g => g.table === 'O'), position: { x: 68, y: 80 } },
     { id: 'P', name: 'テーブルP', guests: mockGuests.filter(g => g.table === 'P'), position: { x: 88, y: 80 } },
   ];
@@ -452,7 +430,7 @@ export default function SeatingPage() {
 
           {/* フッター */}
           <div className="text-center text-sm text-gray-600">
-            <p>御両家の皆様 ご参列下さいまして真にお疲れ申し上げます</p>
+            <p>御席の不順 ご芳名に誤字がございましたら深くお詫び申し上げます</p>
           </div>
         </motion.div>
       </div>
