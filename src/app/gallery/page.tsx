@@ -1,7 +1,7 @@
 'use client';
 
 import { motion } from 'framer-motion';
-import { Camera, Heart, Download, X } from 'lucide-react';
+import { Camera, Heart, X } from 'lucide-react';
 import { useState } from 'react';
 import Image from 'next/image';
 

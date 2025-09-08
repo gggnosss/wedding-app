@@ -14,7 +14,7 @@ interface MenuSection {
   title: string;
   subtitle?: string;
   items: MenuItem[];
-  icon: React.ComponentType<any>;
+  icon: React.ComponentType<{ className?: string }>;
 }
 
 export default function MenuPage() {
