@@ -24,39 +24,39 @@ interface Table {
 }
 
 // ボタニカル装飾コンポーネント
-const FloralDecoration = ({ className = "", isCorner = false }: { className?: string; isCorner?: boolean }) => (
-  <div className={`absolute ${className}`}>
-    <svg 
-      width={isCorner ? "120" : "80"} 
-      height={isCorner ? "120" : "80"} 
-      viewBox="0 0 120 120" 
-      className="text-sage/40 fill-current"
-    >
-      {/* 花と葉のSVGパス */}
-      <path d="M30 60c-15-15 0-30 15-15s30 0 15 15-15 15-30 0z" className="text-rose-300/60 fill-current" />
-      <path d="M70 50c-10-10 0-20 10-10s20 0 10 10-10 10-20 0z" className="text-pink-200/60 fill-current" />
-      <path d="M50 80c-8-8 0-16 8-8s16 0 8 8-8 8-16 0z" className="text-rose-200/60 fill-current" />
-      <path d="M20 40Q40 20 60 40Q50 50 30 60Q10 50 20 40" className="text-sage/30 fill-current" />
-      <path d="M80 70Q100 50 120 70Q110 80 90 90Q70 80 80 70" className="text-sage/30 fill-current" />
-      <path d="M40 100Q60 80 80 100Q70 110 50 120Q30 110 40 100" className="text-sage/30 fill-current" />
-    </svg>
-  </div>
-);
+// const FloralDecoration = ({ className = "", isCorner = false }: { className?: string; isCorner?: boolean }) => (
+//   <div className={`absolute ${className}`}>
+//     <svg 
+//       width={isCorner ? "120" : "80"} 
+//       height={isCorner ? "120" : "80"} 
+//       viewBox="0 0 120 120" 
+//       className="text-sage/40 fill-current"
+//     >
+//       {/* 花と葉のSVGパス */}
+//       <path d="M30 60c-15-15 0-30 15-15s30 0 15 15-15 15-30 0z" className="text-rose-300/60 fill-current" />
+//       <path d="M70 50c-10-10 0-20 10-10s20 0 10 10-10 10-20 0z" className="text-pink-200/60 fill-current" />
+//       <path d="M50 80c-8-8 0-16 8-8s16 0 8 8-8 8-16 0z" className="text-rose-200/60 fill-current" />
+//       <path d="M20 40Q40 20 60 40Q50 50 30 60Q10 50 20 40" className="text-sage/30 fill-current" />
+//       <path d="M80 70Q100 50 120 70Q110 80 90 90Q70 80 80 70" className="text-sage/30 fill-current" />
+//       <path d="M40 100Q60 80 80 100Q70 110 50 120Q30 110 40 100" className="text-sage/30 fill-current" />
+//     </svg>
+//   </div>
+// );
 
 // 花のリース装飾
-const FloralWreath = () => (
-  <svg width="48" height="48" viewBox="0 0 48 48" className="absolute -top-2 -right-2">
-    <circle cx="24" cy="24" r="20" fill="none" stroke="#9CAF88" strokeWidth="1" opacity="0.3" />
-    <circle cx="24" cy="8" r="3" fill="#E8B4CB" opacity="0.6" />
-    <circle cx="40" cy="24" r="3" fill="#D4A5C7" opacity="0.6" />
-    <circle cx="24" cy="40" r="3" fill="#E8B4CB" opacity="0.6" />
-    <circle cx="8" cy="24" r="3" fill="#D4A5C7" opacity="0.6" />
-    <circle cx="35" cy="13" r="2" fill="#F5C6D4" opacity="0.7" />
-    <circle cx="35" cy="35" r="2" fill="#F5C6D4" opacity="0.7" />
-    <circle cx="13" cy="35" r="2" fill="#F5C6D4" opacity="0.7" />
-    <circle cx="13" cy="13" r="2" fill="#F5C6D4" opacity="0.7" />
-  </svg>
-);
+// const FloralWreath = () => (
+//   <svg width="48" height="48" viewBox="0 0 48 48" className="absolute -top-2 -right-2">
+//     <circle cx="24" cy="24" r="20" fill="none" stroke="#9CAF88" strokeWidth="1" opacity="0.3" />
+//     <circle cx="24" cy="8" r="3" fill="#E8B4CB" opacity="0.6" />
+//     <circle cx="40" cy="24" r="3" fill="#D4A5C7" opacity="0.6" />
+//     <circle cx="24" cy="40" r="3" fill="#E8B4CB" opacity="0.6" />
+//     <circle cx="8" cy="24" r="3" fill="#D4A5C7" opacity="0.6" />
+//     <circle cx="35" cy="13" r="2" fill="#F5C6D4" opacity="0.7" />
+//     <circle cx="35" cy="35" r="2" fill="#F5C6D4" opacity="0.7" />
+//     <circle cx="13" cy="35" r="2" fill="#F5C6D4" opacity="0.7" />
+//     <circle cx="13" cy="13" r="2" fill="#F5C6D4" opacity="0.7" />
+//   </svg>
+// );
 
 export default function SeatingPage() {
   const [selectedGuest, setSelectedGuest] = useState<Guest | null>(null);
