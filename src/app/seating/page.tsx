@@ -375,12 +375,17 @@ export default function SeatingPage() {
         <motion.div
           initial={{ opacity: 0, y: 30 }}
           animate={{ opacity: 1, y: 0 }}
-          className="rounded-3xl p-4 sm:p-12 shadow-xl border border-sage/20 relative overflow-hidden"
+          className="rounded-3xl p-2 sm:p-12 shadow-xl border border-sage/20 relative"
           style={{ background: '#F7F5F3' }}
         >
+          {/* モバイル用説明テキスト */}
+          <div className="block sm:hidden text-center mb-4">
+            <p className="text-xs text-gray-600">横にスクロールして全体をご覧ください</p>
+          </div>
+
           {/* 会場レイアウト */}
-          <div className="relative h-[500px] sm:h-[700px] mb-6 sm:mb-12">
-            <div className="w-full h-full relative scale-[0.65] sm:scale-100 origin-top-left -translate-x-[27%] -translate-y-[27%] sm:translate-x-0 sm:translate-y-0">
+          <div className="relative mb-6 sm:mb-12 overflow-x-auto overflow-y-hidden">
+            <div className="w-[900px] h-[700px] sm:w-full sm:h-[700px] relative mx-auto">
             {/* 新郎新婦席 (高砂席) */}
             <div
               className="absolute bg-gradient-to-r from-primary/30 to-sage/30 rounded-xl px-6 py-3 z-10 border-2 border-primary/20 flex items-center justify-center"
@@ -443,9 +448,9 @@ export default function SeatingPage() {
                           left: `${64 + x}px`,
                           top: `${64 + y}px`,
                           transform: 'translate(-50%, -50%)',
-                          width: '65px',
-                          fontSize: '10px',
-                          lineHeight: '1.1'
+                          width: '70px',
+                          fontSize: '11px',
+                          lineHeight: '1.2'
                         }}
                         onClick={() => setSelectedGuest(guest)}
                       >
@@ -461,7 +466,7 @@ export default function SeatingPage() {
           </div>
 
           {/* フッター */}
-          <div className="text-center text-xs sm:text-sm text-gray-600">
+          <div className="text-center text-xs sm:text-sm text-gray-600 px-2">
             <p>御席の不順 ご芳名に誤字がございましたら深くお詫び申し上げます</p>
           </div>
         </motion.div>
