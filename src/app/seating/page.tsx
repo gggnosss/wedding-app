@@ -294,16 +294,49 @@ export default function SeatingPage() {
         </svg>
       </div>
 
-      <div className="relative z-10 max-w-6xl mx-auto px-6 py-12">
+      <div className="relative z-10 max-w-6xl mx-auto px-4 sm:px-6 py-8 sm:py-12">
         {/* ヘッダー */}
         <motion.div
           initial={{ opacity: 0, y: 20 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.8 }}
-          className="text-center mb-16"
+          className="text-center mb-8 sm:mb-16"
         >
-          {/* 新郎新婦の名前とイラスト */}
-          <div className="flex items-center justify-center mb-8">
+          {/* モバイル用レイアウト */}
+          <div className="block sm:hidden mb-6">
+            <div className="text-center mb-4">
+              <p className="text-xs text-gray-600 mb-1">結婚披露宴列席者御席次表</p>
+              <div className="flex justify-center items-center space-x-4 text-xs text-gray-600">
+                <span>菅野家</span>
+                <span>津田家</span>
+              </div>
+            </div>
+            
+            <div className="flex items-center justify-center mb-4">
+              <Image
+                src="/images/seating/新郎新婦_イラスト_フリー.png"
+                alt="新郎新婦イラスト"
+                width={80}
+                height={100}
+                className="object-contain"
+              />
+            </div>
+
+            <div className="text-center mb-2">
+              <div className="font-serif text-base">
+                <span className="mr-6">Hayato</span>
+                <span>Eriko</span>
+              </div>
+            </div>
+
+            <div className="text-center">
+              <p className="text-xs text-gray-600">2025.12.06</p>
+              <p className="text-xs text-gray-600">於 アプローズスクエア 東京迎賓館</p>
+            </div>
+          </div>
+
+          {/* デスクトップ用レイアウト */}
+          <div className="hidden sm:flex items-center justify-center mb-8">
             <div className="text-center mr-12">
               <p className="font-serif text-sm text-gray-600 mb-1">菅野家</p>
               <p className="font-serif text-sm text-gray-600">津田家</p>
@@ -342,13 +375,12 @@ export default function SeatingPage() {
         <motion.div
           initial={{ opacity: 0, y: 30 }}
           animate={{ opacity: 1, y: 0 }}
-          // transition={{ duration: 0.8, delay: 0.3 }}
-          // className="bg-white/70 backdrop-blur-sm rounded-3xl p-12 shadow-xl border border-sage/20 relative"
-          className="rounded-3xl p-12 shadow-xl border border-sage/20 relative"
+          className="rounded-3xl p-4 sm:p-12 shadow-xl border border-sage/20 relative overflow-hidden"
           style={{ background: '#F7F5F3' }}
         >
           {/* 会場レイアウト */}
-          <div className="relative h-[700px] mb-12">
+          <div className="relative h-[500px] sm:h-[700px] mb-6 sm:mb-12">
+            <div className="w-full h-full relative scale-[0.65] sm:scale-100 origin-top-left -translate-x-[27%] -translate-y-[27%] sm:translate-x-0 sm:translate-y-0">
             {/* 新郎新婦席 (高砂席) */}
             <div
               className="absolute bg-gradient-to-r from-primary/30 to-sage/30 rounded-xl px-6 py-3 z-10 border-2 border-primary/20 flex items-center justify-center"
@@ -425,11 +457,11 @@ export default function SeatingPage() {
 
               </motion.div>
             ))}
+            </div>
           </div>
 
-
           {/* フッター */}
-          <div className="text-center text-sm text-gray-600">
+          <div className="text-center text-xs sm:text-sm text-gray-600">
             <p>御席の不順 ご芳名に誤字がございましたら深くお詫び申し上げます</p>
           </div>
         </motion.div>
