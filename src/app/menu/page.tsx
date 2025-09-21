@@ -1,7 +1,7 @@
 'use client';
 
 import { motion } from 'framer-motion';
-import { BookOpen, Wine, Coffee, Utensils, Cake, Beef, IceCreamBowl, Fish, Soup, Salad } from 'lucide-react';
+import { BookOpen, Wine, Cake, Beef, IceCreamBowl, Fish, Soup, Salad } from 'lucide-react';
 import Image from 'next/image';
 
 interface MenuItem {
