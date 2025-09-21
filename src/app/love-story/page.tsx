@@ -121,7 +121,7 @@ export default function LoveStoryPage() {
           <div className="absolute inset-0 bg-gradient-to-t from-black/50 via-transparent to-transparent" />
           <div className="absolute bottom-8 left-8 right-8 text-center">
             <p className="font-serif text-2xl md:text-3xl text-white font-light">
-              Taro & Hanako
+              Hayato & Eriko
             </p>
             <p className="text-white/90 mt-2">
               2022年7月 - 2024年12月
