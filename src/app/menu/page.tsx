@@ -1,7 +1,7 @@
 'use client';
 
 import { motion } from 'framer-motion';
-import { BookOpen, Wine, Coffee, Utensils } from 'lucide-react';
+import { BookOpen, Wine, Coffee, Utensils, Cake, Beef, IceCreamBowl, Fish, Soup, Salad } from 'lucide-react';
 import Image from 'next/image';
 
 interface MenuItem {
@@ -20,61 +20,73 @@ interface MenuSection {
 export default function MenuPage() {
   const courseMenu: MenuSection[] = [
     {
-      title: 'Appetizer',
-      subtitle: '前菜',
-      icon: Utensils,
+      title: 'Premier',
+      // subtitle: '前菜',
+      icon: Salad,
       items: [
         {
-          name: 'シーフードカルパッチョ',
-          description: '旬の白身魚と海老のカルパッチョ　レモンオリーブオイルソース',
-          image: 'https://images.unsplash.com/photo-1551248429-40975aa4de74?w=600&h=400&fit=crop'
+          name: '～開花～\nベストブライダル特性\nサーモンのマリネと檸檬のコンポジション',
+          description: '',
+          image: ''
         }
       ]
     },
     {
-      title: 'Soup',
-      subtitle: 'スープ',
-      icon: Coffee,
+      title: 'Deuxième',
+      // subtitle: 'スープ',
+      icon: Soup,
       items: [
         {
-          name: 'カボチャのポタージュ',
-          description: '北海道産カボチャの温かなポタージュ　生クリームとパセリオイル'
+          name: 'カリフラワーのヴルーテ\nトリュフとヘーゼルナッツ添え',
+          description: ''
         }
       ]
     },
     {
-      title: 'Fish',
-      subtitle: '魚料理',
-      icon: Utensils,
+      title: 'Poisson',
+      // subtitle: '魚料理',
+      icon: Fish,
       items: [
         {
-          name: '真鯛のソテー',
-          description: '瀬戸内産真鯛のソテー　季節野菜のラタトゥイユ添え　ブールブランソース',
-          image: '/images/menu/fish.png'
+          name: '真鯛のバプール\nイベリコ豚のチョリソとピペラード',
+          description: '',
+          image: ''
         }
       ]
     },
     {
-      title: 'Meat',
-      subtitle: 'お肉料理',
-      icon: Utensils,
+      title: 'Granité',
+      // subtitle: 'お肉料理',
+      icon: IceCreamBowl,
       items: [
         {
-          name: '国産牛フィレ肉のロースト',
-          description: '厳選国産牛フィレ肉のロースト　季節野菜とマデラワインソース',
-          image: '/images/menu/meat.png'
+          name: 'ピンクグレープフルーツの\nフローズンジュレ',
+          description: '',
+          image: ''
+        }
+      ]
+    },
+    {
+      title: 'Viande',
+      // subtitle: 'デザート',
+      icon: Beef,
+      items: [
+        {
+          name: 'フォアグラ！！！',
+          description: '',
+          image: ''
         }
       ]
     },
     {
       title: 'Dessert',
-      subtitle: 'デザート',
-      icon: Coffee,
+      // subtitle: 'デザート',
+      icon: Cake,
       items: [
         {
-          name: 'ウェディングケーキ',
-          description: 'フランス産ヴァローナチョコレートとベリーのウェディングケーキ',
-          image: '/images/menu/dessert.png'
+          name: '赤桃のムースと白桃のソルベ\nベリーニ仕立て',
+          description: '',
+          image: ''
         }
       ]
     }
@@ -82,35 +94,82 @@ export default function MenuPage() {
 
   const drinkMenu = [
     {
-      category: 'Champagne & Sparkling',
+      category: 'ワイン（白）',
       items: [
-        'Dom Pérignon Vintage 2010',
-        'Veuve Clicquot Brut',
-        'Prosecco di Valdobbiadene DOCG'
+        'CHデロードブラン'
       ]
     },
     {
-      category: 'Wine',
+      category: 'ワイン（赤）',
       items: [
-        'Chablis Premier Cru 2019',
-        'Sancerre Rouge 2018',
-        'Barolo DOCG 2017'
+        'CHデュ・クロデロードボルドー シューぺリユール'
       ]
     },
     {
-      category: 'Cocktail',
+      category: 'ロゼワイン',
       items: [
-        'Signature Wedding Cocktail',
-        'Classic Martini',
-        'Whiskey Sour'
+        'プラネタロゼ',
+        'プラネタ'
       ]
     },
     {
-      category: 'Non-Alcoholic',
+      category: 'ビール',
       items: [
-        'フレッシュフルーツジュース',
-        'スパークリングウォーター',
-        'コーヒー・紅茶'
+        'サッポロエビス'
+      ]
+    },
+    {
+      category: 'ノンアルコールビール',
+      items: [
+        'サッポロプレミアムアルコールフリー'
+      ]
+    },
+    {
+      category: 'ウィスキー',
+      items: [
+        'デュワーズ ホワイトラベル'
+      ]
+    },
+    {
+      category: '焼酎',
+      items: [
+        '白水（麦）',
+        '黒霧島（芋）'
+      ]
+    },
+    {
+      category: '日本酒',
+      items: [
+        '獺祭　純米大吟醸'
+      ]
+    },
+    {
+      category: 'カクテル',
+      items: [
+        'ウォッカ',
+        'ジン'
+      ]
+    },
+    {
+      category: 'ソフトドリンク',
+      items: [
+        'ほうじ茶・ウーロン茶',
+        'オレンジ・アップル',
+        'ジンジャーエール・コーラ',
+      ]
+    },
+    {
+      category: 'ミネラルウォーター',
+      items: [
+        'スルジーヴァ ナチュラル',
+        'スルジーヴァ スパークリング'
+      ]
+    },
+    {
+      category: 'パトリックフォン',
+      items: [
+        'メルロー種 赤ブドウジュース',
+        'ソーヴィニヨン種 白ブドウジュース'
       ]
     }
   ];
@@ -190,10 +249,15 @@ export default function MenuPage() {
                         </div>
                       )}
                       <div className="text-center">
-                        <h4 className="font-serif text-xl font-medium text-accent mb-3">
-                          {item.name}
+                        <h4 className="font-serif text-xl font-medium text-accent mb-3 leading-loose">
+                          {item.name.split('\n').map((line, index) => (
+                            <span key={index}>
+                              {line}
+                              {index < item.name.split('\n').length - 1 && <br />}
+                            </span>
+                          ))}
                         </h4>
-                        <p className="text-accent/80 leading-relaxed max-w-2xl mx-auto">
+                        <p className="text-accent/80 leading-loose max-w-2xl mx-auto">
                           {item.description}
                         </p>
                       </div>
@@ -238,7 +302,7 @@ export default function MenuPage() {
                     {category.items.map((item, itemIndex) => (
                       <p
                         key={itemIndex}
-                        className="text-accent/80 leading-relaxed"
+                        className="text-accent/80 leading-loose"
                       >
                         {item}
                       </p>
@@ -258,7 +322,7 @@ export default function MenuPage() {
           className="text-center mt-16"
         >
           <div className="bg-secondary rounded-2xl p-8">
-            <p className="text-accent/80 leading-relaxed italic">
+            <p className="text-accent/80 leading-loose italic">
               お料理は季節の食材を使用しているため、内容が変更になる場合がございます。<br />
               アレルギーをお持ちの方は、スタッフまでお気軽にお声かけください。
             </p>
