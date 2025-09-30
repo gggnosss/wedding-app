@@ -19,14 +19,12 @@ export default function LoveStoryPage() {
       title: '初めての出会い\nin THE SINGLE',
       description: '私たちの出会いは相席屋でした！\n20分間の相席時間で、君に決めた⭐\nまさに運命の出会いでした。',
       image: '/images/love-story/S__35577874.jpg',
-      // pathIcon: '👥',
       side: 'right'
     },
     {
       date: '2022年9月',
       title: '交際スタート',
       description: 'いつもお酒を飲んでばかりだったので、告白ができなかった新郎。\nいざ新婦をドライブに誘うも、告白しきれず。\n痺れを切らした新婦のセリフ\n「今日告白してくれると思ったのに〜〜〜！」',
-      // pathIcon: '💕',
       image: '/images/love-story/S__35577874.jpg',
       side: 'left'
     },
@@ -34,8 +32,6 @@ export default function LoveStoryPage() {
       date: '2022年12月',
       title: '初めてのクリスマスイブ🎄',
       description: '丸の内デートをした後、\n新婦宅でクリスマスパーティ\nその3年後、ふたりは婚約するのである…！',
-      image: '/images/love-story/relationship-start.png',
-      // pathIcon: '🎄',
       image: '/images/love-story/S__35577874.jpg',
       side: 'right'
     },
@@ -43,8 +39,6 @@ export default function LoveStoryPage() {
       date: '2023年4月',
       title: '石垣島旅行',
       description: 'オールインクルーシブのリゾートホテルにて\n新郎、新婦の食欲と食い意地、食後の膨れたお腹に惚れ直す。',
-      image: '/images/love-story/first-trip.png',
-      // pathIcon: '✈️',
       image: '/images/love-story/S__35577874.jpg',
       side: 'left'
     },
@@ -53,7 +47,6 @@ export default function LoveStoryPage() {
       title: '同棲開始',
       description: '一緒に住み始めました。料理を作ったり、掃除をしたり、日常の小さな幸せを共有するようになりました。',
       image: '/images/love-story/S__35577874.jpg',
-      // pathIcon: '🏠',
       side: 'right'
     },
     {
@@ -61,7 +54,6 @@ export default function LoveStoryPage() {
       title: '1周年記念',
       description: '付き合って1年の記念日。お互いに手紙を書いて交換しました。改めてお互いの気持ちを確認できた大切な日でした。',
       image: '/images/love-story/S__35577874.jpg',
-      // pathIcon: '📝',
       side: 'left'
     },
     {
@@ -69,14 +61,12 @@ export default function LoveStoryPage() {
       title: 'プロポーズ',
       description: '思い出の美術館で、こっそりと準備していた指輪でプロポーズしました。涙ながらに「はい」と言ってくれた瞬間は一生忘れません。',
       image: '/images/love-story/S__35577874.jpg',
-      // pathIcon: '💍',
       side: 'right'
     },
     {
       date: '2024年6月',
       title: '両家顔合わせ',
       description: 'お互いの家族と初めて会いました。緊張していましたが、両方の家族ともとても温かく迎えてくれて、安心しました。',
-      // pathIcon: '👨‍👩‍👧‍👦',
       image: '/images/love-story/S__35577874.jpg',
       side: 'left'
     },
@@ -85,7 +75,6 @@ export default function LoveStoryPage() {
       title: '前撮り撮影',
       description: '結婚式の前撮りをしました。ドレス姿を初めて見た時の感動は今でも忘れられません。',
       image: '/images/love-story/S__35577874.jpg',
-      // pathIcon: '📸',
       side: 'right'
     },
     {
@@ -93,7 +82,6 @@ export default function LoveStoryPage() {
       title: '結婚式当日',
       description: '今日という特別な日を、大切な皆様と一緒に迎えることができました。これからもよろしくお願いします。',
       image: '/images/love-story/S__35577874.jpg',
-      // pathIcon: '💒',
       side: 'left'
     }
   ];
