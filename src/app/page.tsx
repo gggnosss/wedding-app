@@ -51,7 +51,7 @@ export default function Home() {
             src="/images/hero/20250629浅草-151-2.jpg"
             alt="カップル写真"
             fill
-            className="object-cover object-left-center md:object-center"
+            className="object-cover"
             priority
           />
           <div className="absolute inset-0 bg-black/40" />
