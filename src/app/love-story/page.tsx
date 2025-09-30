@@ -23,21 +23,21 @@ export default function LoveStoryPage() {
     },
     {
       date: '2022年9月',
-      title: '初デート',
-      description: '美術館デートをしました。同じ作品を見て同じように感動している姿を見て、価値観が合うなと感じた瞬間でした。',
+      title: '交際スタート',
+      description: 'いつもお酒を飲んでばかりだったので、告白ができなかった新郎。\nいざ新婦をドライブに誘うも、告白しきれず。\n痺れを切らした新婦のセリフ\n「今日告白してくれると思ったのに〜〜〜！」',
       side: 'left'
     },
     {
       date: '2022年12月',
-      title: '付き合い始め',
-      description: 'クリスマスイブの夜、イルミネーションの下で正式にお付き合いが始まりました。',
+      title: '初めてのクリスマスイブ🎄',
+      description: '丸の内デートをした後、\n新婦宅でクリスマスパーティ\nその3年後、ふたりは婚約するのである…！',
       image: '/images/love-story/relationship-start.png',
       side: 'right'
     },
     {
-      date: '2023年5月',
-      title: '初めての旅行',
-      description: '京都へ二人で初めての旅行。桜は散っていたけれど、新緑の美しい季節で、たくさんの思い出を作りました。',
+      date: '2023年4月',
+      title: '石垣島旅行',
+      description: 'オールインクルーシブのリゾートホテルにて\n新郎、新婦の食欲と食い意地、食後の膨れたお腹に惚れ直す。',
       image: '/images/love-story/first-trip.png',
       side: 'left'
     },
@@ -131,8 +131,8 @@ export default function LoveStoryPage() {
 
         {/* Timeline */}
         <div className="relative">
-          {/* Vertical Line - Right edge for mobile, center for desktop */}
-          <div className="absolute right-4 md:left-1/2 md:transform md:-translate-x-1/2 w-0.5 bg-sage/30 h-full" />
+          {/* Vertical Line - Right edge for both mobile and desktop */}
+          <div className="absolute right-4 w-0.5 bg-sage/30 h-full" />
 
           <div className="space-y-12">
             {timelineEvents.map((event, index) => (
@@ -141,15 +141,13 @@ export default function LoveStoryPage() {
                 initial={{ opacity: 0, x: -50 }}
                 whileInView={{ opacity: 1, x: 0 }}
                 transition={{ duration: 0.6, delay: index * 0.1 }}
-                className={`relative flex items-center md:${
-                  event.side === 'left' ? 'flex-row-reverse' : 'flex-row'
-                }`}
+                className="relative flex items-center"
               >
-                {/* Timeline Dot - Right edge for mobile, center for desktop */}
-                <div className="absolute right-4 md:left-1/2 transform -translate-x-1/2 md:transform md:-translate-x-1/2 w-4 h-4 bg-sage rounded-full border-4 border-white shadow-lg z-10" />
+                {/* Timeline Dot - Right edge for both mobile and desktop */}
+                <div className="absolute right-4 transform -translate-x-1/2 w-4 h-4 bg-sage rounded-full border-4 border-white shadow-lg z-10" />
 
-                {/* Content */}
-                <div className={`w-full pr-12 md:w-5/12 md:pr-0 ${event.side === 'left' ? 'md:pr-8' : 'md:pl-8'}`}>
+                {/* Content - consistent width for all events */}
+                <div className="w-full pr-12 max-w-2xl">
                   <div className="bg-white rounded-3xl shadow-xl p-6 md:p-8">
                     {event.image && (
                       <div className="relative h-48 rounded-2xl overflow-hidden mb-6">
@@ -173,15 +171,12 @@ export default function LoveStoryPage() {
                         {event.title}
                       </h3>
                       
-                      <p className="text-accent/80 leading-relaxed">
+                      <p className="text-accent/80 leading-relaxed whitespace-pre-line">
                         {event.description}
                       </p>
                     </div>
                   </div>
                 </div>
-
-                {/* Empty space for the other side - only on desktop */}
-                <div className="hidden md:block md:w-5/12" />
               </motion.div>
             ))}
           </div>
