@@ -18,7 +18,7 @@ export default function LoveStoryPage() {
       date: '2022年7月',
       title: '初めての出会い\nin THE SINGLE',
       description: '私たちの出会いは相席屋でした！\n20分間の相席時間で、君に決めた⭐\nまさに運命の出会いでした。',
-      image: '/images/love-story/first-meeting.png',
+      image: '/images/love-story/S__35577874.jpg',
       side: 'right'
     },
     {
