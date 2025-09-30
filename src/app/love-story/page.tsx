@@ -16,8 +16,8 @@ export default function LoveStoryPage() {
   const timelineEvents: TimelineEvent[] = [
     {
       date: '2022年7月',
-      title: '初めての出会い in THE Single',
-      description: '共通の友人の紹介で知り合いました。初対面なのになぜかとても話しやすくて、気がつくと夜遅くまで話していました。',
+      title: '初めての出会い\nin THE SINGLE',
+      description: '私たちの出会いは相席屋でした！\n20分間の相席時間で、君に決めた⭐\nまさに運命の出会いでした。',
       image: '/images/love-story/first-meeting.png',
       side: 'right'
     },
@@ -169,7 +169,7 @@ export default function LoveStoryPage() {
                         </span>
                       </div>
                       
-                      <h3 className="font-serif text-xl font-medium text-accent mb-4">
+                      <h3 className="font-serif text-xl font-medium text-accent mb-4 whitespace-pre-line">
                         {event.title}
                       </h3>
                       
