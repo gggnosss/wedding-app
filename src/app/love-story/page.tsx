@@ -116,41 +116,18 @@ export default function LoveStoryPage() {
           </p>
         </motion.div>
 
-        {/* Hero Image */}
-        <motion.div
-          initial={{ opacity: 0, scale: 0.9 }}
-          animate={{ opacity: 1, scale: 1 }}
-          transition={{ duration: 0.8, delay: 0.2 }}
-          className="relative h-64 md:h-80 rounded-3xl overflow-hidden shadow-2xl mb-16"
-        >
-          <Image
-            src="/images/love-story/hero-couple.png"
-            alt="カップル写真"
-            fill
-            className="object-cover"
-          />
-          <div className="absolute inset-0 bg-gradient-to-t from-black/50 via-transparent to-transparent" />
-          <div className="absolute bottom-8 left-8 right-8 text-center">
-            <p className="font-serif text-2xl md:text-3xl text-white font-light">
-              Hayato & Eriko
-            </p>
-            <p className="text-white/90 mt-2">
-              2022年7月 - 2025年12月
-            </p>
-          </div>
-        </motion.div>
 
         {/* Wave Timeline */}
-        <div className="relative min-h-[2000px]">
+        <div className="relative min-h-[3000px] md:min-h-[2500px]">
           {/* SVG Wave Path */}
           <svg 
             className="absolute inset-0 w-full h-full z-0" 
-            viewBox="0 0 800 2000" 
+            viewBox="0 0 800 3000" 
             preserveAspectRatio="xMidYMin meet"
           >
             {/* Wave Path */}
             <path
-              d="M400 50 Q200 150 400 250 T400 450 Q600 550 400 650 T400 850 Q200 950 400 1050 T400 1250 Q600 1350 400 1450 T400 1650 Q200 1750 400 1850"
+              d="M400 100 Q200 200 400 350 T400 650 Q600 800 400 950 T400 1250 Q200 1400 400 1550 T400 1850 Q600 2000 400 2150 T400 2450 Q200 2600 400 2750"
               stroke="#9CAF88"
               strokeWidth="3"
               fill="none"
@@ -160,10 +137,10 @@ export default function LoveStoryPage() {
 
           {/* Timeline Events positioned along the wave */}
           {timelineEvents.map((event, index) => {
-            // Calculate position along the wave
-            const yPosition = 50 + (index * 200);
+            // Calculate position along the wave with more spacing
+            const yPosition = 100 + (index * 350);
             const isLeft = event.side === 'left';
-            const xOffset = isLeft ? -250 : 50;
+            const xOffset = isLeft ? -180 : 20;
             
             return (
               <motion.div
@@ -180,9 +157,9 @@ export default function LoveStoryPage() {
               >
                 {/* Path Icon on the wave */}
                 <div 
-                  className="absolute z-20 w-12 h-12 bg-white rounded-full shadow-lg flex items-center justify-center text-xl border-3 border-sage"
+                  className="absolute z-20 w-8 h-8 md:w-12 md:h-12 bg-white rounded-full shadow-lg flex items-center justify-center text-sm md:text-xl border-2 md:border-3 border-sage"
                   style={{
-                    left: isLeft ? '280px' : '-50px',
+                    left: isLeft ? '200px' : '-30px',
                     top: '50%',
                     transform: 'translateY(-50%)',
                   }}
@@ -191,9 +168,9 @@ export default function LoveStoryPage() {
                 </div>
 
                 {/* Event Content */}
-                <div className="w-80 bg-white rounded-3xl shadow-xl p-6">
+                <div className="w-64 md:w-80 bg-transparent p-3 md:p-6">
                   {event.image && (
-                    <div className="relative h-32 rounded-2xl overflow-hidden mb-4">
+                    <div className="relative h-24 md:h-32 rounded-2xl overflow-hidden mb-3 md:mb-4">
                       <Image
                         src={event.image}
                         alt={event.title}
@@ -204,17 +181,17 @@ export default function LoveStoryPage() {
                   )}
                   
                   <div className="text-center">
-                    <div className="inline-flex items-center justify-center px-3 py-1 bg-sage/10 rounded-full mb-3">
+                    <div className="inline-flex items-center justify-center px-2 py-1 md:px-3 md:py-1 bg-sage/10 rounded-full mb-2 md:mb-3">
                       <span className="text-sage font-medium text-xs">
                         {event.date}
                       </span>
                     </div>
                     
-                    <h3 className="font-serif text-lg font-medium text-accent mb-3 whitespace-pre-line">
+                    <h3 className="font-serif text-sm md:text-lg font-medium text-accent mb-2 md:mb-3 whitespace-pre-line leading-tight">
                       {event.title}
                     </h3>
                     
-                    <p className="text-accent/80 text-sm leading-relaxed whitespace-pre-line">
+                    <p className="text-accent/80 text-xs md:text-sm leading-relaxed whitespace-pre-line">
                       {event.description}
                     </p>
                   </div>
