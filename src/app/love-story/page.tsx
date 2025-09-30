@@ -111,25 +111,25 @@ export default function LoveStoryPage() {
 
         {/* Timeline */}
         <div className="relative">
-          {/* Vertical Line */}
-          <div className="absolute left-1/2 transform -translate-x-1/2 w-0.5 bg-sage/30 h-full" />
+          {/* Vertical Line - Right edge for mobile, center for desktop */}
+          <div className="absolute right-4 md:left-1/2 md:transform md:-translate-x-1/2 w-0.5 bg-sage/30 h-full" />
 
           <div className="space-y-12">
             {timelineEvents.map((event, index) => (
               <motion.div
                 key={index}
-                initial={{ opacity: 0, x: event.side === 'left' ? -50 : 50 }}
+                initial={{ opacity: 0, x: -50 }}
                 whileInView={{ opacity: 1, x: 0 }}
                 transition={{ duration: 0.6, delay: index * 0.1 }}
-                className={`relative flex items-center ${
+                className={`relative flex items-center md:${
                   event.side === 'left' ? 'flex-row-reverse' : 'flex-row'
                 }`}
               >
-                {/* Timeline Dot */}
-                <div className="absolute left-1/2 transform -translate-x-1/2 w-4 h-4 bg-sage rounded-full border-4 border-white shadow-lg z-10" />
+                {/* Timeline Dot - Right edge for mobile, center for desktop */}
+                <div className="absolute right-4 md:left-1/2 transform -translate-x-1/2 md:transform md:-translate-x-1/2 w-4 h-4 bg-sage rounded-full border-4 border-white shadow-lg z-10" />
 
                 {/* Content */}
-                <div className={`w-5/12 ${event.side === 'left' ? 'pr-8' : 'pl-8'}`}>
+                <div className={`w-full pr-12 md:w-5/12 md:pr-0 ${event.side === 'left' ? 'md:pr-8' : 'md:pl-8'}`}>
                   <div className="bg-transparent p-3 md:p-6">
                     {event.image && (
                       <div className="relative h-24 md:h-32 w-24 md:w-32 rounded-2xl overflow-hidden mx-auto mb-3 md:mb-4">
@@ -160,8 +160,8 @@ export default function LoveStoryPage() {
                   </div>
                 </div>
 
-                {/* Empty space for the other side */}
-                <div className="w-5/12" />
+                {/* Empty space for the other side - only on desktop */}
+                <div className="hidden md:block md:w-5/12" />
               </motion.div>
             ))}
           </div>
