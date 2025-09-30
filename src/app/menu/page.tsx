@@ -1,7 +1,7 @@
 'use client';
 
 import { motion } from 'framer-motion';
-import { BookOpen, Wine, Cake, Beef, IceCreamBowl, Fish, Soup, Salad } from 'lucide-react';
+import { Utensils, Wine, Cake, Beef, IceCreamBowl, Fish, Soup, Salad } from 'lucide-react';
 import Image from 'next/image';
 
 interface MenuItem {
@@ -185,7 +185,7 @@ export default function MenuPage() {
           className="text-center mb-16"
         >
           <div className="inline-flex items-center justify-center w-16 h-16 bg-sage/20 rounded-full mb-6">
-            <BookOpen className="w-8 h-8 text-sage" />
+            <Utensils className="w-8 h-8 text-sage" />
           </div>
           <h1 className="font-serif text-3xl md:text-4xl font-light text-accent mb-4">
             Wedding Menu

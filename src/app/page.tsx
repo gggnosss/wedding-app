@@ -2,7 +2,7 @@
 
 import Link from 'next/link';
 import { motion } from 'framer-motion';
-import { ArrowDown, Heart, Users, Utensils, Camera } from 'lucide-react';
+import { ArrowDown, Heart, Users, Utensils, Crown } from 'lucide-react';
 import Image from 'next/image';
 
 export default function Home() {
@@ -27,7 +27,7 @@ export default function Home() {
       href: '/about',
       title: 'About Us', 
       subtitle: '新郎新婦プロフィール',
-      icon: Heart,
+      icon: Crown,
       color: 'bg-warm-gray',
       position: 'bottom-left'
     },
@@ -35,7 +35,7 @@ export default function Home() {
       href: '/love-story',
       title: 'Love Story',
       subtitle: 'ラブストーリー', 
-      icon: Camera,
+      icon: Heart,
       color: 'bg-sage/80',
       position: 'bottom-right'
     }
