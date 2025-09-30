@@ -20,20 +20,20 @@ export default function Navigation() {
     <nav className="fixed top-0 left-0 right-0 z-50 bg-white/90 backdrop-blur-md border-b border-gray-100">
       <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="flex justify-between items-center h-16">
-          <Link href="/" className="font-serif text-2xl font-bold text-accent">
+          <Link href="/" className="font-serif text-lg sm:text-2xl font-bold text-accent">
             Wedding App
           </Link>
           
-          <div className="flex space-x-8">
+          <div className="flex space-x-2 sm:space-x-8">
             {navItems.map(({ href, label, icon: Icon }) => {
               const isActive = pathname === href;
               return (
                 <Link
                   key={href}
                   href={href}
-                  className="relative flex items-center space-x-2 text-sm font-medium transition-colors"
+                  className="relative flex items-center space-x-1 sm:space-x-2 text-xs sm:text-sm font-medium transition-colors"
                 >
-                  <Icon size={16} />
+                  <Icon size={14} className="sm:size-4" />
                   <span className={isActive ? 'text-primary' : 'text-gray-600 hover:text-primary'}>
                     {label}
                   </span>
