@@ -24,7 +24,7 @@ export default function Navigation() {
             Wedding App
           </Link>
           
-          <div className="flex space-x-2 sm:space-x-8 w-full sm:w-auto justify-start sm:justify-end">
+          <div className="flex space-x-4 sm:space-x-8 w-full sm:w-auto justify-start sm:justify-end">
             {navItems.map(({ href, label, icon: Icon }) => {
               const isActive = pathname === href;
               return (
