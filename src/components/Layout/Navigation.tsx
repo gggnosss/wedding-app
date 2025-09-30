@@ -19,12 +19,12 @@ export default function Navigation() {
   return (
     <nav className="fixed top-0 left-0 right-0 z-50 bg-white/90 backdrop-blur-md border-b border-gray-100">
       <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
-        <div className="flex justify-between items-center h-16">
-          <Link href="/" className="font-serif text-lg sm:text-2xl font-bold text-accent">
+        <div className="flex justify-between sm:justify-between items-center h-16">
+          <Link href="/" className="hidden sm:block font-serif text-2xl font-bold text-accent">
             Wedding App
           </Link>
           
-          <div className="flex space-x-2 sm:space-x-8">
+          <div className="flex space-x-2 sm:space-x-8 w-full sm:w-auto justify-start sm:justify-end">
             {navItems.map(({ href, label, icon: Icon }) => {
               const isActive = pathname === href;
               return (

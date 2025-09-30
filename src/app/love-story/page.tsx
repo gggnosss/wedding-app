@@ -9,6 +9,7 @@ interface TimelineEvent {
   title: string;
   description: string;
   image?: string;
+  illustration?: string;
   side: 'left' | 'right';
 }
 
@@ -19,6 +20,7 @@ export default function LoveStoryPage() {
       title: '初めての出会い\nin THE SINGLE',
       description: '私たちの出会いは相席屋でした！\n20分間の相席時間で、君に決めた⭐\nまさに運命の出会いでした。',
       image: '/images/love-story/S__35577874.jpg',
+      // illustration: '/images/love-story/illustration1.png', // ← ここにイラストのパスを追加
       side: 'right'
     },
     {
@@ -156,6 +158,18 @@ export default function LoveStoryPage() {
                           alt={event.title}
                           fill
                           className="object-cover"
+                        />
+                      </div>
+                    )}
+                    
+                    {event.illustration && (
+                      <div className="relative h-32 md:h-40 rounded-2xl overflow-hidden mb-6 bg-cream/30 flex items-center justify-center">
+                        <Image
+                          src={event.illustration}
+                          alt={event.title}
+                          width={200}
+                          height={160}
+                          className="object-contain max-h-full"
                         />
                       </div>
                     )}
