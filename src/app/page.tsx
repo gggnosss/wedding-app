@@ -2,7 +2,7 @@
 
 import Link from 'next/link';
 import { motion } from 'framer-motion';
-import { ArrowDown, Heart, Users, BookOpen, Camera } from 'lucide-react';
+import { ArrowDown, Heart, Users, Utensils, Camera } from 'lucide-react';
 import Image from 'next/image';
 
 export default function Home() {
@@ -11,7 +11,7 @@ export default function Home() {
       href: '/menu',
       title: 'Menu',
       subtitle: '本日のお料理',
-      icon: BookOpen,
+      icon: Utensils,
       color: 'bg-sage',
       position: 'top-left'
     },
@@ -51,7 +51,7 @@ export default function Home() {
             src="/images/hero/20250629浅草-151.jpg"
             alt="カップル写真"
             fill
-            className="object-cover"
+            className="object-cover object-left-center md:object-center"
             priority
           />
           <div className="absolute inset-0 bg-black/40" />

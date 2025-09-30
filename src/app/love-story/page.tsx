@@ -97,7 +97,7 @@ export default function LoveStoryPage() {
           className="text-center mb-16"
         >
           <div className="inline-flex items-center justify-center w-16 h-16 bg-sage/20 rounded-full mb-6">
-            <Camera className="w-8 h-8 text-sage" />
+            <Heart className="w-8 h-8 text-sage" />
           </div>
           <h1 className="font-serif text-3xl md:text-4xl font-light text-accent mb-4">
             Love Story
