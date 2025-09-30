@@ -104,7 +104,7 @@ export default function SeatingPage() {
 
     // テーブルF
     { id: 'F1', name: '渡邊　拓樹　様',   nameEn: 'Hiroki Watanabe',   relationship: '新郎友人', table: 'F', avatar: '/images/seating/guest-1.png', description: '麻布' },
-    { id: 'F2', name: '渋谷　暁　様',     nameEn: 'Satoshi Shibuya',   relationship: '新郎友人', table: 'F', avatar: '/images/seating/guest-2.png', description: '麻布' },
+    // { id: 'F2', name: '渋谷　暁　様',     nameEn: 'Satoshi Shibuya',   relationship: '新郎友人', table: 'F', avatar: '/images/seating/guest-2.png', description: '麻布' },
     { id: 'F6', name: '小林　弘明　様',   nameEn: 'Hiroaki Kobayashi', relationship: '新郎友人', table: 'F', avatar: '/images/seating/guest-6.png', description: '麻布' },
     { id: 'F3', name: '栗木　春綱　様',   nameEn: 'Harutsuna Kuriki',  relationship: '新郎友人', table: 'F', avatar: '/images/seating/guest-3.png', description: '麻布' },
     { id: 'F5', name: '寄木　勝理　様',   nameEn: 'Masataka Yoriki',   relationship: '新郎友人', table: 'F', avatar: '/images/seating/guest-5.png', description: '麻布' },
@@ -154,7 +154,7 @@ export default function SeatingPage() {
     { id: 'L2', name: '前田　慶太　様',  nameEn: 'Keita Maeda', relationship: '新婦友人', table: 'L', avatar: '/images/seating/guest-10.png', description: 'XXX' },
     { id: 'L6', name: '洞口　由宇　様', nameEn: 'Yu Horaguchi', relationship: '新婦友人', table: 'L', avatar: '/images/seating/guest-4.png', description: 'XXX' },
     { id: 'L3', name: '織田　浩平　様',  nameEn: 'Kohei Oda', relationship: '新婦友人', table: 'L', avatar: '/images/seating/guest-1.png', description: 'XXX' },
-    { id: 'L4', name: '仮杉本　陽美　様', nameEn: 'Akimi Sugimoto', relationship: '新婦友人', table: 'L', avatar: '/images/seating/guest-2.png', description: 'XXX' },
+    { id: 'L4', name: '栗原　陽美　様', nameEn: 'Akimi Sugimoto', relationship: '新婦友人', table: 'L', avatar: '/images/seating/guest-2.png', description: 'XXX' },
     { id: 'L5', name: '杉本　祐美　様', nameEn: 'Yuumi Sugimoto', relationship: '新婦友人', table: 'L', avatar: '/images/seating/guest-3.png', description: 'XXX' },
  
     // テーブルM
@@ -170,8 +170,8 @@ export default function SeatingPage() {
     { id: 'N2', name: '新里　妃那　様', nameEn: 'Hina Shinzato', relationship: '新婦友人', table: 'N', avatar: '/images/seating/guest-4.png', description: 'ー' },
     { id: 'N3', name: '伊田　洸　様	', nameEn: 'Hikari Ida', relationship: '新婦友人', table: 'N', avatar: '/images/seating/guest-5.png', description: 'ー' },
     { id: 'N4', name: '岡本　典子　様', nameEn: 'Noriko Okamoto', relationship: '新婦友人', table: 'N', avatar: '/images/seating/guest-6.png', description: 'ー' },
-    { id: 'N6', name: '中山　りこ　様', nameEn: 'Riko Nakayama', relationship: '新婦友人', table: 'N', avatar: '/images/seating/guest-8.png', description: 'ー' },
-    { id: 'N7', name: 'XXX　あやこ　様', nameEn: 'Ayako', relationship: '新婦友人', table: 'N', avatar: '/images/seating/guest-8.png', description: 'ー' },
+    { id: 'N6', name: '丹　莉子　様', nameEn: 'Riko Tan', relationship: '新婦友人', table: 'N', avatar: '/images/seating/guest-8.png', description: 'ー' },
+    { id: 'N7', name: '村上　紋子　様', nameEn: 'Ayako Murakami', relationship: '新婦友人', table: 'N', avatar: '/images/seating/guest-8.png', description: 'ー' },
     { id: 'N5', name: '鈴木　真凛　様', nameEn: 'Marin Suzuki', relationship: '新婦友人', table: 'N', avatar: '/images/seating/guest-7.png', description: 'ー' },
 
     // テーブルO
@@ -188,7 +188,7 @@ export default function SeatingPage() {
     { id: 'P2', name: '平井　湖雪　様',   nameEn: 'Koyuki Hirai',   relationship: '新婦親族', table: 'P', avatar: '/images/seating/guest-6.png', description: 'XXX' },
     { id: 'P1', name: '平井　資晃　様',   nameEn: 'Yoshiaki Hirai', relationship: '新婦親族', table: 'P', avatar: '/images/seating/guest-5.png', description: 'XXX' },
     { id: 'P5', name: '津田　仁　様',     nameEn: 'Hitoshi Tsuda',  relationship: '新婦家族', table: 'P', avatar: '/images/seating/guest-9.png', description: 'XXX' },
-    { id: 'P6', name: '津田　三恵子　様', nameEn: 'Mieko Tsuda',    relationship: '新婦親族', table: 'P', avatar: '/images/seating/guest-10.png', description: 'XXX' },
+    { id: 'P6', name: '津田　美枝子　様', nameEn: 'Mieko Tsuda',    relationship: '新婦親族', table: 'P', avatar: '/images/seating/guest-10.png', description: 'XXX' },
   ];
 
   // 新郎新婦席データ（左の真ん中に配置、見切れないように調整）
