@@ -48,7 +48,7 @@ export default function Home() {
         {/* Background Image */}
         <div className="absolute inset-0">
           <Image
-            src="/images/hero/20250629浅草-151.jpg"
+            src="/images/hero/20250629浅草-151-2.jpg"
             alt="カップル写真"
             fill
             className="object-cover object-left-center md:object-center"
