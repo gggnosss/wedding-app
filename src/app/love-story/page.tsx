@@ -1,7 +1,7 @@
 'use client';
 
 import { motion } from 'framer-motion';
-import { Heart, Camera } from 'lucide-react';
+import { Heart } from 'lucide-react';
 import Image from 'next/image';
 
 interface TimelineEvent {
