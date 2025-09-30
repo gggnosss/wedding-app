@@ -219,17 +219,17 @@ export default function MenuPage() {
                 transition={{ duration: 0.6, delay: sectionIndex * 0.1 }}
                 className="bg-white rounded-3xl shadow-xl overflow-hidden"
               >
-                <div className="p-8 md:p-12">
-                  <div className="flex items-center justify-center mb-8">
-                    <div className="inline-flex p-3 rounded-full bg-sage/10 mr-4">
-                      <section.icon className="w-6 h-6 text-sage" />
+                <div className="p-4 md:p-12">
+                  <div className="flex items-center justify-center mb-4 md:mb-8">
+                    <div className="inline-flex p-2 md:p-3 rounded-full bg-sage/10 mr-2 md:mr-4">
+                      <section.icon className="w-4 h-4 md:w-6 md:h-6 text-sage" />
                     </div>
                     <div className="text-center">
-                      <h3 className="font-serif text-2xl font-light text-accent">
+                      <h3 className="font-serif text-lg md:text-2xl font-light text-accent">
                         {section.title}
                       </h3>
                       {section.subtitle && (
-                        <p className="text-accent/70 text-sm mt-1">
+                        <p className="text-accent/70 text-xs md:text-sm mt-1">
                           {section.subtitle}
                         </p>
                       )}
@@ -237,9 +237,9 @@ export default function MenuPage() {
                   </div>
 
                   {section.items.map((item, itemIndex) => (
-                    <div key={itemIndex} className="mb-8 last:mb-0">
+                    <div key={itemIndex} className="mb-4 md:mb-8 last:mb-0">
                       {item.image && (
-                        <div className="relative h-48 rounded-2xl overflow-hidden mb-6">
+                        <div className="relative h-24 md:h-48 rounded-2xl overflow-hidden mb-3 md:mb-6">
                           <Image
                             src={item.image}
                             alt={item.name}
@@ -249,7 +249,7 @@ export default function MenuPage() {
                         </div>
                       )}
                       <div className="text-center">
-                        <h4 className="font-serif text-xl font-medium text-accent mb-3 leading-loose">
+                        <h4 className="font-serif text-sm md:text-xl font-medium text-accent mb-2 md:mb-3 leading-tight md:leading-loose">
                           {item.name.split('\n').map((line, index) => (
                             <span key={index}>
                               {line}
@@ -257,7 +257,7 @@ export default function MenuPage() {
                             </span>
                           ))}
                         </h4>
-                        <p className="text-accent/80 leading-loose max-w-2xl mx-auto">
+                        <p className="text-accent/80 text-xs md:text-base leading-relaxed md:leading-loose max-w-2xl mx-auto">
                           {item.description}
                         </p>
                       </div>
@@ -285,8 +285,8 @@ export default function MenuPage() {
             <p className="text-accent/70">ドリンクメニュー</p>
           </div>
 
-          <div className="bg-white rounded-3xl shadow-xl p-8 md:p-12">
-            <div className="grid grid-cols-1 md:grid-cols-2 gap-12">
+          <div className="bg-white rounded-3xl shadow-xl p-4 md:p-12">
+            <div className="grid grid-cols-1 md:grid-cols-2 gap-6 md:gap-12">
               {drinkMenu.map((category, categoryIndex) => (
                 <motion.div
                   key={category.category}
@@ -295,14 +295,14 @@ export default function MenuPage() {
                   transition={{ duration: 0.6, delay: categoryIndex * 0.1 }}
                   className="text-center"
                 >
-                  <h3 className="font-serif text-xl font-medium text-accent mb-6 pb-2 border-b border-sage/30">
+                  <h3 className="font-serif text-sm md:text-xl font-medium text-accent mb-3 md:mb-6 pb-1 md:pb-2 border-b border-sage/30">
                     {category.category}
                   </h3>
-                  <div className="space-y-4">
+                  <div className="space-y-2 md:space-y-4">
                     {category.items.map((item, itemIndex) => (
                       <p
                         key={itemIndex}
-                        className="text-accent/80 leading-loose"
+                        className="text-accent/80 text-xs md:text-base leading-relaxed md:leading-loose"
                       >
                         {item}
                       </p>
