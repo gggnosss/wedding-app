@@ -118,16 +118,16 @@ export default function LoveStoryPage() {
 
 
         {/* Wave Timeline */}
-        <div className="relative min-h-[3000px] md:min-h-[2500px]">
+        <div className="relative min-h-[3200px] md:min-h-[2800px]">
           {/* SVG Wave Path */}
           <svg 
             className="absolute inset-0 w-full h-full z-0" 
             viewBox="0 0 800 3000" 
             preserveAspectRatio="xMidYMin meet"
           >
-            {/* Wave Path */}
+            {/* Smooth Wave Path */}
             <path
-              d="M400 100 Q200 200 400 350 T400 650 Q600 800 400 950 T400 1250 Q200 1400 400 1550 T400 1850 Q600 2000 400 2150 T400 2450 Q200 2600 400 2750"
+              d="M400 100 C200 200 200 300 400 350 C600 400 600 500 400 650 C200 800 200 900 400 950 C600 1000 600 1100 400 1250 C200 1400 200 1500 400 1550 C600 1600 600 1700 400 1850 C200 2000 200 2100 400 2150 C600 2200 600 2300 400 2450 C200 2600 200 2700 400 2750"
               stroke="#9CAF88"
               strokeWidth="3"
               fill="none"
@@ -138,9 +138,8 @@ export default function LoveStoryPage() {
           {/* Timeline Events positioned along the wave */}
           {timelineEvents.map((event, index) => {
             // Calculate position along the wave with more spacing
-            const yPosition = 100 + (index * 350);
+            const yPosition = 100 + (index * 400);
             const isLeft = event.side === 'left';
-            const xOffset = isLeft ? -180 : 20;
             
             return (
               <motion.div
@@ -148,29 +147,52 @@ export default function LoveStoryPage() {
                 initial={{ opacity: 0, scale: 0.8 }}
                 whileInView={{ opacity: 1, scale: 1 }}
                 transition={{ duration: 0.6, delay: index * 0.1 }}
-                className="absolute z-10"
+                className="absolute z-10 w-full"
                 style={{
                   top: `${yPosition}px`,
-                  left: `calc(50% + ${xOffset}px)`,
-                  transform: 'translateX(-50%)',
                 }}
               >
                 {/* Path Icon on the wave */}
                 <div 
                   className="absolute z-20 w-8 h-8 md:w-12 md:h-12 bg-white rounded-full shadow-lg flex items-center justify-center text-sm md:text-xl border-2 md:border-3 border-sage"
                   style={{
-                    left: isLeft ? '200px' : '-30px',
-                    top: '50%',
-                    transform: 'translateY(-50%)',
+                    left: '50%',
+                    top: '80px',
+                    transform: 'translateX(-50%)',
                   }}
                 >
                   {event.pathIcon}
                 </div>
 
-                {/* Event Content */}
-                <div className="w-64 md:w-80 bg-transparent p-3 md:p-6">
+                {/* Date and Title positioned along the wave */}
+                <div 
+                  className="absolute z-10 text-center"
+                  style={{
+                    left: isLeft ? '20%' : '60%',
+                    top: '20px',
+                    width: '120px',
+                  }}
+                >
+                  <div className="text-accent font-medium text-xs mb-2">
+                    {event.date}
+                  </div>
+                  <div className="text-accent font-serif text-sm font-medium whitespace-pre-line leading-tight">
+                    ~{event.title}~
+                  </div>
+                </div>
+
+                {/* Image and Description */}
+                <div 
+                  className="absolute"
+                  style={{
+                    left: isLeft ? '55%' : '15%',
+                    top: '120px',
+                    width: '180px',
+                  }}
+                >
+                  {/* Image */}
                   {event.image && (
-                    <div className="relative h-24 md:h-32 rounded-2xl overflow-hidden mb-3 md:mb-4">
+                    <div className="relative h-32 w-32 rounded-2xl overflow-hidden mx-auto mb-4">
                       <Image
                         src={event.image}
                         alt={event.title}
@@ -180,18 +202,9 @@ export default function LoveStoryPage() {
                     </div>
                   )}
                   
-                  <div className="text-center">
-                    <div className="inline-flex items-center justify-center px-2 py-1 md:px-3 md:py-1 bg-sage/10 rounded-full mb-2 md:mb-3">
-                      <span className="text-sage font-medium text-xs">
-                        {event.date}
-                      </span>
-                    </div>
-                    
-                    <h3 className="font-serif text-sm md:text-lg font-medium text-accent mb-2 md:mb-3 whitespace-pre-line leading-tight">
-                      {event.title}
-                    </h3>
-                    
-                    <p className="text-accent/80 text-xs md:text-sm leading-relaxed whitespace-pre-line">
+                  {/* Description text */}
+                  <div className="text-center px-2">
+                    <p className="text-accent/80 text-xs leading-relaxed whitespace-pre-line">
                       {event.description}
                     </p>
                   </div>
