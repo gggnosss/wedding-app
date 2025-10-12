@@ -125,7 +125,7 @@ export default function LoveStoryPage() {
 
         {/* Timeline */}
         <div className="relative">
-          {timelineData.map((yearGroup, yearIndex) => (
+          {timelineData.map((yearGroup) => (
             <div key={yearGroup.year} className="mb-16">
               {/* Year Header */}
               <motion.div
