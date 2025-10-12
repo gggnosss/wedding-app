@@ -146,7 +146,8 @@ export default function LoveStoryPage() {
                 initial={{ opacity: 0, x: -30 }}
                 whileInView={{ opacity: 1, x: 0 }}
                 transition={{ duration: 0.6 }}
-                className="sticky top-16 z-30 bg-white/90 backdrop-blur-md pb-4 mb-8 pt-4 rounded-lg mx-2"
+                className="sticky top-16 z-30 bg-transparent pb-4 mb-8 pt-4"
+                style={{ marginLeft: '-48px' }}
               >
                 <div className="flex items-center">
                   <div className="w-12 h-12 bg-sage rounded-full flex items-center justify-center mr-6 shadow-md">
@@ -182,7 +183,7 @@ export default function LoveStoryPage() {
                       <div className="absolute left-6 w-3 h-3 bg-sage rounded-full border-2 border-white shadow-md z-10 transform -translate-x-1/2" />
 
                       {/* Content */}
-                      <div className="ml-12 bg-white/90 backdrop-blur-sm p-6 flex-1 rounded-xl shadow-sm">
+                      <div className="ml-12 bg-transparent p-6 flex-1">
                         <div className="flex flex-col md:flex-row md:items-start gap-4">
                           {/* Image */}
                           {event.image && (
