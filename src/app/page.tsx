@@ -80,7 +80,10 @@ export default function Home() {
               className="mb-12"
             >
               <p className="text-xl md:text-2xl text-white/90 font-light mb-4">
-                本日はお忙しい中、私たちの結婚式にお越しいただき
+                本日はお忙しい中
+              </p>
+              <p className="text-xl md:text-2xl text-white/90 font-light mb-4">
+                私たちの結婚式にお越しいただき
               </p>
               <p className="text-xl md:text-2xl text-white/90 font-light mb-6">
                 誠にありがとうございます
@@ -98,7 +101,7 @@ export default function Home() {
               className="mb-16"
             >
               <p className="font-serif text-3xl md:text-4xl text-white/95 font-light">
-                ERIKO & HAYATO
+                HAYATO & ERIKO
               </p>
             </motion.div>
           </motion.div>

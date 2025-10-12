@@ -241,59 +241,6 @@ export default function SeatingPage() {
       <FloralDecoration className="top-0 right-0 transform scale-x-[-1]" isCorner={true} />
       <FloralDecoration className="bottom-0 left-0 transform scale-y-[-1]" isCorner={true} />
       <FloralDecoration className="bottom-0 right-0 transform scale-[-1]" isCorner={true} /> */}
-      {/* 四隅の花のリース */}
-      <div className="absolute top-4 left-4">
-        <svg width="80" height="80" viewBox="0 0 80 80">
-          <circle cx="40" cy="40" r="35" fill="none" stroke="#B8A082" strokeWidth="2" opacity="0.3" />
-          <circle cx="40" cy="10" r="4" fill="#E8B4CB" opacity="0.7" />
-          <circle cx="70" cy="40" r="4" fill="#D4A5C7" opacity="0.7" />
-          <circle cx="40" cy="70" r="4" fill="#E8B4CB" opacity="0.7" />
-          <circle cx="10" cy="40" r="4" fill="#D4A5C7" opacity="0.7" />
-          <circle cx="60" cy="20" r="3" fill="#F5C6D4" opacity="0.8" />
-          <circle cx="60" cy="60" r="3" fill="#F5C6D4" opacity="0.8" />
-          <circle cx="20" cy="60" r="3" fill="#F5C6D4" opacity="0.8" />
-          <circle cx="20" cy="20" r="3" fill="#F5C6D4" opacity="0.8" />
-        </svg>
-      </div>
-      <div className="absolute top-4 right-4">
-        <svg width="80" height="80" viewBox="0 0 80 80">
-          <circle cx="40" cy="40" r="35" fill="none" stroke="#B8A082" strokeWidth="2" opacity="0.3" />
-          <circle cx="40" cy="10" r="4" fill="#E8B4CB" opacity="0.7" />
-          <circle cx="70" cy="40" r="4" fill="#D4A5C7" opacity="0.7" />
-          <circle cx="40" cy="70" r="4" fill="#E8B4CB" opacity="0.7" />
-          <circle cx="10" cy="40" r="4" fill="#D4A5C7" opacity="0.7" />
-          <circle cx="60" cy="20" r="3" fill="#F5C6D4" opacity="0.8" />
-          <circle cx="60" cy="60" r="3" fill="#F5C6D4" opacity="0.8" />
-          <circle cx="20" cy="60" r="3" fill="#F5C6D4" opacity="0.8" />
-          <circle cx="20" cy="20" r="3" fill="#F5C6D4" opacity="0.8" />
-        </svg>
-      </div>
-      <div className="absolute bottom-4 left-4">
-        <svg width="80" height="80" viewBox="0 0 80 80">
-          <circle cx="40" cy="40" r="35" fill="none" stroke="#B8A082" strokeWidth="2" opacity="0.3" />
-          <circle cx="40" cy="10" r="4" fill="#E8B4CB" opacity="0.7" />
-          <circle cx="70" cy="40" r="4" fill="#D4A5C7" opacity="0.7" />
-          <circle cx="40" cy="70" r="4" fill="#E8B4CB" opacity="0.7" />
-          <circle cx="10" cy="40" r="4" fill="#D4A5C7" opacity="0.7" />
-          <circle cx="60" cy="20" r="3" fill="#F5C6D4" opacity="0.8" />
-          <circle cx="60" cy="60" r="3" fill="#F5C6D4" opacity="0.8" />
-          <circle cx="20" cy="60" r="3" fill="#F5C6D4" opacity="0.8" />
-          <circle cx="20" cy="20" r="3" fill="#F5C6D4" opacity="0.8" />
-        </svg>
-      </div>
-      <div className="absolute bottom-4 right-4">
-        <svg width="80" height="80" viewBox="0 0 80 80">
-          <circle cx="40" cy="40" r="35" fill="none" stroke="#B8A082" strokeWidth="2" opacity="0.3" />
-          <circle cx="40" cy="10" r="4" fill="#E8B4CB" opacity="0.7" />
-          <circle cx="70" cy="40" r="4" fill="#D4A5C7" opacity="0.7" />
-          <circle cx="40" cy="70" r="4" fill="#E8B4CB" opacity="0.7" />
-          <circle cx="10" cy="40" r="4" fill="#D4A5C7" opacity="0.7" />
-          <circle cx="60" cy="20" r="3" fill="#F5C6D4" opacity="0.8" />
-          <circle cx="60" cy="60" r="3" fill="#F5C6D4" opacity="0.8" />
-          <circle cx="20" cy="60" r="3" fill="#F5C6D4" opacity="0.8" />
-          <circle cx="20" cy="20" r="3" fill="#F5C6D4" opacity="0.8" />
-        </svg>
-      </div>
 
       <div className="relative z-10 max-w-6xl mx-auto px-4 sm:px-6 py-8 sm:py-12">
         {/* ヘッダー */}
@@ -439,7 +386,7 @@ export default function SeatingPage() {
                         className="cursor-pointer hover:bg-gray-100 px-2 py-1 rounded transition-all duration-200 text-right min-w-[90px]"
                         onClick={() => setSelectedGuest(guest)}
                       >
-                        <p className="text-gray-800 font-medium text-xs leading-tight text-right">{guest.name}</p>
+                        <p className="text-gray-800 font-medium text-[10px] sm:text-xs leading-tight text-right">{guest.name}</p>
                       </div>
                     ))}
                   </div>
@@ -457,7 +404,7 @@ export default function SeatingPage() {
                         className="cursor-pointer hover:bg-gray-100 px-2 py-1 rounded transition-all duration-200 text-right min-w-[90px]"
                         onClick={() => setSelectedGuest(guest)}
                       >
-                        <p className="text-gray-800 font-medium text-xs leading-tight text-right">{guest.name}</p>
+                        <p className="text-gray-800 font-medium text-[10px] sm:text-xs leading-tight text-right">{guest.name}</p>
                       </div>
                     ))}
                   </div>
