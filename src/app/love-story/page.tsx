@@ -101,8 +101,22 @@ export default function LoveStoryPage() {
   ];
 
   return (
-    <div className="min-h-screen bg-gradient-to-br from-cream via-white to-secondary">
-      <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 py-16">
+    <div className="min-h-screen relative">
+      {/* Background Image - Using Next.js Image component */}
+      <div className="fixed inset-0 z-0">
+        <Image
+          src="/images/love-story/background.jpg"
+          alt="Love Story Background"
+          fill
+          className="object-cover"
+          style={{ zIndex: 0 }}
+        />
+      </div>
+      
+      {/* Background Overlay */}
+      <div className="absolute inset-0 z-10 bg-white/20" />
+      
+      <div className="relative z-20 max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 py-16">
         {/* Header */}
         <motion.div
           initial={{ opacity: 0, y: 30 }}
@@ -132,7 +146,7 @@ export default function LoveStoryPage() {
                 initial={{ opacity: 0, x: -30 }}
                 whileInView={{ opacity: 1, x: 0 }}
                 transition={{ duration: 0.6 }}
-                className="sticky top-16 z-30 bg-gradient-to-br from-cream via-white to-secondary backdrop-blur-md pb-4 mb-8 pt-4"
+                className="sticky top-16 z-30 bg-white/90 backdrop-blur-md pb-4 mb-8 pt-4 rounded-lg mx-2"
               >
                 <div className="flex items-center">
                   <div className="w-12 h-12 bg-sage rounded-full flex items-center justify-center mr-6 shadow-md">
@@ -168,7 +182,7 @@ export default function LoveStoryPage() {
                       <div className="absolute left-6 w-3 h-3 bg-sage rounded-full border-2 border-white shadow-md z-10 transform -translate-x-1/2" />
 
                       {/* Content */}
-                      <div className="ml-12 bg-transparent p-6 flex-1">
+                      <div className="ml-12 bg-white/90 backdrop-blur-sm p-6 flex-1 rounded-xl shadow-sm">
                         <div className="flex flex-col md:flex-row md:items-start gap-4">
                           {/* Image */}
                           {event.image && (

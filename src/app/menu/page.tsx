@@ -130,8 +130,7 @@ export default function MenuPage() {
         >
           <div className="bg-secondary rounded-2xl p-8">
             <p className="text-accent/80 leading-loose italic">
-              お料理は季節の食材を使用しているため、内容が変更になる場合がございます。<br />
-              アレルギーをお持ちの方は、スタッフまでお気軽にお声かけください。
+              <br />
             </p>
           </div>
         </motion.div>
