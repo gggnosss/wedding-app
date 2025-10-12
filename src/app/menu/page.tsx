@@ -1,47 +1,123 @@
 'use client';
 
 import { motion } from 'framer-motion';
-
+import Image from 'next/image';
+import { useState, useEffect } from 'react';
 
 export default function MenuPage() {
+  const [currentImage, setCurrentImage] = useState(0);
+  const [touchStartX, setTouchStartX] = useState(0);
+  const [touchEndX, setTouchEndX] = useState(0);
+
+  const images = [
+    {
+      src: "/images/menu/canva-menu-page1.png",
+      alt: "Wedding Menu - Food Menu"
+    },
+    {
+      src: "/images/menu/canva-menu-page2.png", 
+      alt: "Wedding Menu - Drink Menu"
+    }
+  ];
+
+  const nextImage = () => {
+    setCurrentImage((prev) => (prev + 1) % images.length);
+  };
+
+  const prevImage = () => {
+    setCurrentImage((prev) => (prev - 1 + images.length) % images.length);
+  };
+
+  const handleTouchStart = (e: React.TouchEvent) => {
+    setTouchStartX(e.targetTouches[0].clientX);
+  };
+
+  const handleTouchMove = (e: React.TouchEvent) => {
+    setTouchEndX(e.targetTouches[0].clientX);
+  };
+
+  const handleTouchEnd = () => {
+    if (!touchStartX || !touchEndX) return;
+    
+    const distance = touchStartX - touchEndX;
+    const isLeftSwipe = distance > 50;
+    const isRightSwipe = distance < -50;
+
+    if (isLeftSwipe) {
+      nextImage();
+    } else if (isRightSwipe) {
+      prevImage();
+    }
+  };
+
+  const handleTapNavigation = (e: React.MouseEvent<HTMLDivElement>) => {
+    const rect = e.currentTarget.getBoundingClientRect();
+    const clickX = e.clientX - rect.left;
+    const width = rect.width;
+    
+    if (clickX < width / 2) {
+      prevImage();
+    } else {
+      nextImage();
+    }
+  };
 
   return (
     <div className="min-h-screen bg-gray-100">
       <div className="w-full">
-        {/* Canva Menu Design */}
+        {/* Menu Carousel */}
         <motion.div
           initial={{ opacity: 0, y: 20 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.8 }}
           className="pt-16"
         >
-          <div 
-            style={{
-              position: 'relative',
-              width: '100%',
-              height: 0,
-              paddingTop: '141.4286%',
-              paddingBottom: 0,
-              overflow: 'hidden',
-              willChange: 'transform'
-            }}
-          >
-            <iframe 
-              loading="lazy" 
-              style={{
-                position: 'absolute',
-                width: '100%',
-                height: '100%',
-                top: 0,
-                left: 0,
-                border: 'none',
-                padding: 0,
-                margin: 0
-              }}
-              src="https://www.canva.com/design/DAG1kTUyAcU/U-R4JUGZsTZACzKucMHG3g/view?embed" 
-              allowFullScreen={true}
-              allow="fullscreen"
-            />
+          <div className="w-full max-w-4xl mx-auto relative">
+            <div 
+              className="relative cursor-pointer"
+              onTouchStart={handleTouchStart}
+              onTouchMove={handleTouchMove}
+              onTouchEnd={handleTouchEnd}
+              onClick={handleTapNavigation}
+            >
+              <Image
+                src={images[currentImage].src}
+                alt={images[currentImage].alt}
+                width={800}
+                height={1200}
+                className="w-full h-auto"
+                priority
+              />
+              
+              {/* Navigation indicators */}
+              <div className="absolute bottom-4 left-1/2 transform -translate-x-1/2 flex space-x-2">
+                {images.map((_, index) => (
+                  <button
+                    key={index}
+                    onClick={(e) => {
+                      e.stopPropagation();
+                      setCurrentImage(index);
+                    }}
+                    className={`w-3 h-3 rounded-full transition-colors ${
+                      index === currentImage ? 'bg-sage' : 'bg-white/50'
+                    }`}
+                  />
+                ))}
+              </div>
+              
+              {/* Invisible tap zones for better UX indication */}
+              <div className="absolute inset-0 flex">
+                <div className="w-1/2 h-full" />
+                <div className="w-1/2 h-full" />
+              </div>
+            </div>
+            
+            {/* Page indicator text */}
+            <div className="text-center mt-4">
+              <span className="text-sm text-gray-600">
+                {currentImage + 1} / {images.length}
+              </span>
+            </div>
           </div>
         </motion.div>
 
