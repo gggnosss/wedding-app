@@ -23,21 +23,21 @@ export default function LoveStoryPage() {
       events: [
         {
           date: '7月',
-          title: '初めての出会い\nin THE SINGLE',
+          title: '🍺初めての出会い\n　　in THE SINGLE',
           description: '私たちの出会いは相席屋でした！\n20分間の相席時間で、君に決めた⭐\nまさに運命の出会いでした。',
           image: '/images/love-story/S__35577874.jpg'
         },
         {
           date: '9月',
-          title: '交際スタート',
+          title: '❤️交際スタート',
           description: 'いつもお酒を飲んでばかりだったので、告白ができなかった新郎。\nいざ新婦をドライブに誘うも、告白しきれず。\n痺れを切らした新婦のセリフ\n「今日告白してくれると思ったのに〜〜〜！」',
-          image: '/images/love-story/S__35577874.jpg'
+          image: '/images/love-story/交際スタート.jpeg'
         },
         {
           date: '12月',
-          title: '初めてのクリスマスイブ🎄',
+          title: '🎄初めてのクリスマスイブ',
           description: '丸の内デートをした後、\n新婦宅でクリスマスパーティ\nその3年後、ふたりは婚約するのである…！',
-          image: '/images/love-story/S__35577874.jpg'
+          image: '/images/love-story/初めてのクリスマスイブ.jpeg'
         }
       ]
     },
@@ -46,21 +46,15 @@ export default function LoveStoryPage() {
       events: [
         {
           date: '4月',
-          title: '石垣島旅行',
-          description: 'オールインクルーシブのリゾートホテルにて\n新郎、新婦の食欲と食い意地、食後の膨れたお腹に惚れ直す。',
-          image: '/images/love-story/S__35577874.jpg'
+          title: '🏝️石垣島旅行',
+          description: 'オールインクルーシブのリゾートホテルにて遊び倒す新郎、\n新婦の食欲と食い意地、食後の膨れたお腹に惚れ直す。',
+          image: '/images/love-story/石垣島旅行.jpeg'
         },
         {
-          date: '8月',
-          title: '同棲開始',
-          description: '一緒に住み始めました。料理を作ったり、掃除をしたり、日常の小さな幸せを共有するようになりました。',
-          image: '/images/love-story/S__35577874.jpg'
-        },
-        {
-          date: '12月',
-          title: '1周年記念',
-          description: '付き合って1年の記念日。お互いに手紙を書いて交換しました。改めてお互いの気持ちを確認できた大切な日でした。',
-          image: '/images/love-story/S__35577874.jpg'
+          date: '11月',
+          title: '🏠同棲開始',
+          description: '急遽家を出なくてはならなくなった新婦\n新郎が住んでる浅草の家へ、ヘルプミー！\nそのまま一緒に住み始める。',
+          image: '/images/love-story/同棲開始.jpeg'
         }
       ]
     },
@@ -68,22 +62,22 @@ export default function LoveStoryPage() {
       year: '2024',
       events: [
         {
-          date: '3月',
-          title: 'プロポーズ',
-          description: '思い出の美術館で、こっそりと準備していた指輪でプロポーズしました。涙ながらに「はい」と言ってくれた瞬間は一生忘れません。',
-          image: '/images/love-story/S__35577874.jpg'
+          date: '5月',
+          title: '🎨付き合ってから毎回行ってるデザフェス',
+          description: 'ハンドメイドの祭典であるデザフェスが\n大好きな新婦に引っ張られるうちに、\n新郎もハンドメイド作品にハマる。\n家にはデザフェスで購入された、\n謎な怪獣たちがたくさん飾られている。',
+          image: '/images/love-story/付き合ってから毎回行ってるデザフェス.jpeg'
         },
         {
-          date: '6月',
-          title: '両家顔合わせ',
-          description: 'お互いの家族と初めて会いました。緊張していましたが、両方の家族ともとても温かく迎えてくれて、安心しました。',
-          image: '/images/love-story/S__35577874.jpg'
+          date: '10月',
+          title: '🏠引っ越し',
+          description: '不動産屋さんから新婦との関係性を\n「婚約者ですか？」と尋ねられた新郎。\n思わず「はい」と言い、\n不動産屋にてフライングプロポーズをする。\nお気に入りのぬいぐるみたち、5体と2人の\n計7名の生活が始まる。',
+          image: '/images/love-story/引っ越し.jpeg'
         },
         {
-          date: '9月',
-          title: '前撮り撮影',
-          description: '結婚式の前撮りをしました。ドレス姿を初めて見た時の感動は今でも忘れられません。',
-          image: '/images/love-story/S__35577874.jpg'
+          date: '12月',
+          title: '💍プロポーズ',
+          description: '家にてクリスマスパーティーをし、\n最後にケーキを切ろうとした新婦の手を止め\n別室にて新婦がプレゼントしたセーターに着替えた\n新郎によるプロポーズ。\n時差で、10分後突然新婦爆泣き\n油断してプロポーズの瞬間に意味わからない服装をしているのは\n新婦の一生の後悔である。',
+          image: '/images/love-story/プロポーズ.jpeg'
         }
       ]
     },
@@ -91,10 +85,16 @@ export default function LoveStoryPage() {
       year: '2025',
       events: [
         {
-          date: '12月',
-          title: '結婚式当日',
-          description: '今日という特別な日を、大切な皆様と一緒に迎えることができました。これからもよろしくお願いします。',
-          image: '/images/love-story/S__35577874.jpg'
+          date: '3月',
+          title: '💗両家顔合わせ&入籍',
+          description: '両家顔合わせの日、\n婚姻届に両家父からサインをもらい\nその足で区役所まで提出。\n流石に疲労困憊だった2人、\n記念写真を撮るも笑顔がひきつる',
+          image: '/images/love-story/両家顔合わせ&入籍.jpeg'
+        },
+        {
+          date: '9月',
+          title: '🇹🇷新婚旅行inトルコ',
+          description: '「カッパドキアの気球が見たい！」\nという新婦の願いからトルコへ飛び立つ。\n9泊10日のトルコ旅で\n2人の絆はより強固なものとなったか？！',
+          image: '/images/love-story/新婚旅行inトルコ.jpeg'
         }
       ]
     }
