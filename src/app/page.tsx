@@ -79,19 +79,19 @@ export default function Home() {
               transition={{ duration: 0.8, delay: 0.5 }}
               className="mb-12"
             >
-              <p className="text-xl md:text-2xl text-white/90 font-light mb-6">
+              <p className="text-lg md:text-xl text-white/90 font-light mb-6">
                 本日はお忙しい中
               </p>
-              <p className="text-xl md:text-2xl text-white/90 font-light mb-6">
+              <p className="text-lg md:text-xl text-white/90 font-light mb-6">
                 私たちの結婚式にお越しいただき
               </p>
-              <p className="text-xl md:text-2xl text-white/90 font-light mb-8">
+              <p className="text-lg md:text-xl text-white/90 font-light mb-8">
                 誠にありがとうございます
               </p>
-              <p className="text-xl md:text-2xl text-white/90 font-light mb-6">
+              <p className="text-lg md:text-xl text-white/90 font-light mb-6">
                 皆様と共に過ごすこの特別な一日が、
               </p>
-              <p className="text-xl md:text-2xl text-white/90 font-light mb-6">
+              <p className="text-lg md:text-xl text-white/90 font-light mb-6">
                 素晴らしい思い出になりますように
               </p>
             </motion.div>
