@@ -35,6 +35,19 @@ const eyesomeScript = localFont({
   fallback: ['cursive'],
 });
 
+const mameron = localFont({
+  src: [
+    {
+      path: './fonts/Mamelon-3-Hi-Regular.otf',
+      weight: '400',
+      style: 'normal',
+    }
+  ],
+  variable: '--font-mameron',
+  display: 'swap',
+  fallback: ['serif'],
+});
+
 export const metadata: Metadata = {
   title: "Wedding App - 結婚式ウェブアプリ",
   description: "招待状と席次表を美しく表示する結婚式向けウェブアプリケーション",
@@ -47,7 +60,7 @@ export default function RootLayout({
 }>) {
   return (
     <html lang="ja">
-      <body className={`${playfair.variable} ${lato.variable} ${zenAntique.variable} ${eyesomeScript.variable} antialiased min-h-screen bg-background`}>
+      <body className={`${playfair.variable} ${lato.variable} ${zenAntique.variable} ${eyesomeScript.variable} ${mameron.variable} antialiased min-h-screen bg-background`}>
         <Navigation />
         <main className="pt-16">
           {children}

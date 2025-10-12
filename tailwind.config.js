@@ -19,9 +19,9 @@ module.exports = {
         muted: 'var(--color-muted)',
       },
       fontFamily: {
-        serif: ['var(--font-chomei)', 'var(--font-zen-antique)', 'serif'],
+        serif: ['var(--font-mameron)', 'serif'],
         sans: ['var(--font-lato)', 'sans-serif'],
-        chomei: ['var(--font-chomei)', 'var(--font-zen-antique)', 'serif'],
+        mameron: ['var(--font-mameron)', 'serif'],
         'eyesome-script': ['var(--font-eyesome-script)', 'cursive'],
       },
     },
