@@ -108,10 +108,7 @@ export default function AboutPage() {
           transition={{ duration: 0.8 }}
           className="text-center mb-16"
         >
-          <div className="inline-flex items-center justify-center w-16 h-16 bg-sage/20 rounded-full mb-6">
-            <Crown className="w-8 h-8 text-sage" />
-          </div>
-          <h1 className="font-serif text-3xl md:text-4xl font-light text-accent mb-4">
+          <h1 className="font-eyesome-script text-4xl md:text-5xl font-normal text-accent mb-4">
             About Us
           </h1>
           <div className="w-16 h-0.5 bg-sage mx-auto mb-6" />

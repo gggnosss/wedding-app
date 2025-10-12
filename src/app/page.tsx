@@ -34,7 +34,7 @@ export default function Home() {
     {
       href: '/our-story',
       title: 'Our Story',
-      subtitle: 'ラブストーリー', 
+      subtitle: '私たちの物語', 
       icon: Heart,
       color: 'bg-sage/80',
       position: 'bottom-right'
