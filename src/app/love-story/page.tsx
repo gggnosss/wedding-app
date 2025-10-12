@@ -24,13 +24,13 @@ export default function LoveStoryPage() {
         {
           date: '7月',
           title: '🍺初めての出会い\n　　in THE SINGLE',
-          description: '私たちの出会いは相席屋でした！\n20分間の相席時間で、君に決めた⭐\nまさに運命の出会いでした。',
+          description: '出会いは相席屋。\n20分間の相席時間で、君に決めた⭐\nまさに運命の出会い…！',
           image: '/images/love-story/S__35577874.jpg'
         },
         {
           date: '9月',
           title: '❤️交際スタート',
-          description: 'いつもお酒を飲んでばかりだったので、告白ができなかった新郎。\nいざ新婦をドライブに誘うも、告白しきれず。\n痺れを切らした新婦のセリフ\n「今日告白してくれると思ったのに〜〜〜！」',
+          description: 'いつもお酒を飲んでばかりだったので、\n告白ができなかった新郎。\nいざ新婦をドライブに誘うも告白しきれず。\n痺れを切らした新婦のセリフ\n「今日告白してくれると思ったのに〜〜〜！」',
           image: '/images/love-story/交際スタート.jpeg'
         },
         {
@@ -47,7 +47,7 @@ export default function LoveStoryPage() {
         {
           date: '4月',
           title: '🏝️石垣島旅行',
-          description: 'オールインクルーシブのリゾートホテルにて遊び倒す新郎、\n新婦の食欲と食い意地、食後の膨れたお腹に惚れ直す。',
+          description: 'オールインクルーシブの\nリゾートホテルにて遊び倒す新郎、\n新婦の食欲と食い意地、\n食後の膨れたお腹に惚れ直す。',
           image: '/images/love-story/石垣島旅行.jpeg'
         },
         {
@@ -63,7 +63,7 @@ export default function LoveStoryPage() {
       events: [
         {
           date: '5月',
-          title: '🎨付き合ってから毎回行ってるデザフェス',
+          title: '🎨毎回行ってるデザフェス',
           description: 'ハンドメイドの祭典であるデザフェスが\n大好きな新婦に引っ張られるうちに、\n新郎もハンドメイド作品にハマる。\n家にはデザフェスで購入された、\n謎な怪獣たちがたくさん飾られている。',
           image: '/images/love-story/付き合ってから毎回行ってるデザフェス.jpeg'
         },
@@ -76,7 +76,7 @@ export default function LoveStoryPage() {
         {
           date: '12月',
           title: '💍プロポーズ',
-          description: '家にてクリスマスパーティーをし、\n最後にケーキを切ろうとした新婦の手を止め\n別室にて新婦がプレゼントしたセーターに着替えた\n新郎によるプロポーズ。\n時差で、10分後突然新婦爆泣き\n油断してプロポーズの瞬間に意味わからない服装をしているのは\n新婦の一生の後悔である。',
+          description: '家にてクリスマスパーティーをし、\n最後にケーキを切ろうとした新婦の手を止め\n別室にて新婦がプレゼントしたセーターに\n着替えた新郎によるプロポーズ。\n時差で、10分後突然新婦爆泣き\n油断してプロポーズの瞬間に\n意味わからない服装をしているのは\n新婦の一生の後悔である。',
           image: '/images/love-story/プロポーズ.jpeg'
         }
       ]
@@ -197,7 +197,7 @@ export default function LoveStoryPage() {
                           )}
                           
                           {/* Text Content */}
-                          <div className="flex-1 text-center md:text-left">
+                          <div className="flex-1 text-left">
                             <h3 className="font-serif text-lg md:text-xl font-medium text-accent mb-3 whitespace-pre-line leading-tight">
                               {event.title}
                             </h3>
