@@ -10,6 +10,7 @@
   --background: #FFFFFF;
   --foreground: #2C3E50;
   --muted: #F5F5F5;
+  --font-chomei: '貂明朝', 'Hiragino Mincho ProN', 'Hiragino Mincho Pro', 'Yu Mincho', '游明朝', 'YuMincho', 'Meiryo', 'メイリオ', serif;
 }
 
 @theme inline {
@@ -27,12 +28,20 @@
 body {
   background: var(--background);
   color: var(--foreground);
-  font-family: var(--font-lato), sans-serif;
+  font-family: var(--font-chomei);
   line-height: 1.6;
 }
 
 .font-serif {
-  font-family: var(--font-playfair), serif;
+  font-family: var(--font-chomei);
+}
+
+.font-sans {
+  font-family: var(--font-lato), sans-serif;
+}
+
+.font-eyesome-script {
+  font-family: var(--font-eyesome-script), cursive !important;
 }
 
 .gradient-gold {
