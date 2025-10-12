@@ -122,8 +122,9 @@ export default function Home() {
               Wedding Information
             </h2>
             <div className="w-16 h-0.5 bg-sage mx-auto mb-6" />
-            <p className="text-lg text-accent/80 leading-relaxed max-w-2xl mx-auto">
-              以下のメニューから、結婚式に関する情報をご覧いただけます
+            <p className="text-lg text-accent/80 leading-relaxed max-w-2xl mx-auto whitespace-pre-line">
+              {`以下のメニューから
+結婚式に関する情報をご覧いただけます`}
             </p>
           </motion.div>
 

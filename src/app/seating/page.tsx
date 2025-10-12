@@ -91,7 +91,7 @@ export default function SeatingPage() {
     { id: 'D3', name: '菊地　悠斗　様',   nameEn: 'Yuto Kikuchi',    relationship: '新婦友人', table: 'D', avatar: '/images/seating/guest-4.png', description: 'XXX' },
     { id: 'D4', name: '菊地　奈々恵　様', nameEn: 'Nanae Kikuchi',   relationship: '新婦友人', table: 'D', avatar: '/images/seating/guest-5.png', description: 'XXX' },
     { id: 'D5', name: '川上　真子　様',   nameEn: 'Mako Kawakami',   relationship: '新婦友人', table: 'D', avatar: '/images/seating/guest-6.png', description: 'XXX' },
-    { id: 'D6', name: '須田　夏子　様',   nameEn: 'Natsuko Suda',    relationship: '新婦友人', table: 'D', avatar: '/images/seating/guest-7.png', description: 'XXX' },
+    // { id: 'D6', name: '須田　夏子　様',   nameEn: 'Natsuko Suda',    relationship: '新婦友人', table: 'D', avatar: '/images/seating/guest-7.png', description: 'XXX' },
 
     // テーブルE
     { id: 'E3', name: '内山　誠　様',      nameEn: 'Makoto Uchiyama', relationship: '新郎友人', table: 'E', avatar: '/images/seating/guest-1.png', description: 'RDL' },
@@ -418,7 +418,8 @@ export default function SeatingPage() {
 
           {/* フッター */}
           <div className="text-center text-xs sm:text-sm text-gray-600 px-2">
-            <p>御席の不順 ご芳名に誤字がございましたら深くお詫び申し上げます</p>
+            <p className="whitespace-pre-line">{`御席の不順 ご芳名に誤字がございましたら
+深くお詫び申し上げます`}</p>
           </div>
         </motion.div>
       </div>

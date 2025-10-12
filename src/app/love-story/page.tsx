@@ -9,80 +9,94 @@ interface TimelineEvent {
   title: string;
   description: string;
   image?: string;
-  side: 'left' | 'right';
+}
+
+interface YearGroup {
+  year: string;
+  events: TimelineEvent[];
 }
 
 export default function LoveStoryPage() {
-  const timelineEvents: TimelineEvent[] = [
+  const timelineData: YearGroup[] = [
     {
-      date: '2022年7月',
-      title: '初めての出会い\nin THE SINGLE',
-      description: '私たちの出会いは相席屋でした！\n20分間の相席時間で、君に決めた⭐\nまさに運命の出会いでした。',
-      image: '/images/love-story/S__35577874.jpg',
-      side: 'right'
+      year: '2022',
+      events: [
+        {
+          date: '7月',
+          title: '初めての出会い\nin THE SINGLE',
+          description: '私たちの出会いは相席屋でした！\n20分間の相席時間で、君に決めた⭐\nまさに運命の出会いでした。',
+          image: '/images/love-story/S__35577874.jpg'
+        },
+        {
+          date: '9月',
+          title: '交際スタート',
+          description: 'いつもお酒を飲んでばかりだったので、告白ができなかった新郎。\nいざ新婦をドライブに誘うも、告白しきれず。\n痺れを切らした新婦のセリフ\n「今日告白してくれると思ったのに〜〜〜！」',
+          image: '/images/love-story/S__35577874.jpg'
+        },
+        {
+          date: '12月',
+          title: '初めてのクリスマスイブ🎄',
+          description: '丸の内デートをした後、\n新婦宅でクリスマスパーティ\nその3年後、ふたりは婚約するのである…！',
+          image: '/images/love-story/S__35577874.jpg'
+        }
+      ]
     },
     {
-      date: '2022年9月',
-      title: '交際スタート',
-      description: 'いつもお酒を飲んでばかりだったので、告白ができなかった新郎。\nいざ新婦をドライブに誘うも、告白しきれず。\n痺れを切らした新婦のセリフ\n「今日告白してくれると思ったのに〜〜〜！」',
-      image: '/images/love-story/S__35577874.jpg',
-      side: 'left'
+      year: '2023',
+      events: [
+        {
+          date: '4月',
+          title: '石垣島旅行',
+          description: 'オールインクルーシブのリゾートホテルにて\n新郎、新婦の食欲と食い意地、食後の膨れたお腹に惚れ直す。',
+          image: '/images/love-story/S__35577874.jpg'
+        },
+        {
+          date: '8月',
+          title: '同棲開始',
+          description: '一緒に住み始めました。料理を作ったり、掃除をしたり、日常の小さな幸せを共有するようになりました。',
+          image: '/images/love-story/S__35577874.jpg'
+        },
+        {
+          date: '12月',
+          title: '1周年記念',
+          description: '付き合って1年の記念日。お互いに手紙を書いて交換しました。改めてお互いの気持ちを確認できた大切な日でした。',
+          image: '/images/love-story/S__35577874.jpg'
+        }
+      ]
     },
     {
-      date: '2022年12月',
-      title: '初めてのクリスマスイブ🎄',
-      description: '丸の内デートをした後、\n新婦宅でクリスマスパーティ\nその3年後、ふたりは婚約するのである…！',
-      image: '/images/love-story/S__35577874.jpg',
-      side: 'right'
+      year: '2024',
+      events: [
+        {
+          date: '3月',
+          title: 'プロポーズ',
+          description: '思い出の美術館で、こっそりと準備していた指輪でプロポーズしました。涙ながらに「はい」と言ってくれた瞬間は一生忘れません。',
+          image: '/images/love-story/S__35577874.jpg'
+        },
+        {
+          date: '6月',
+          title: '両家顔合わせ',
+          description: 'お互いの家族と初めて会いました。緊張していましたが、両方の家族ともとても温かく迎えてくれて、安心しました。',
+          image: '/images/love-story/S__35577874.jpg'
+        },
+        {
+          date: '9月',
+          title: '前撮り撮影',
+          description: '結婚式の前撮りをしました。ドレス姿を初めて見た時の感動は今でも忘れられません。',
+          image: '/images/love-story/S__35577874.jpg'
+        }
+      ]
     },
     {
-      date: '2023年4月',
-      title: '石垣島旅行',
-      description: 'オールインクルーシブのリゾートホテルにて\n新郎、新婦の食欲と食い意地、食後の膨れたお腹に惚れ直す。',
-      image: '/images/love-story/S__35577874.jpg',
-      side: 'left'
-    },
-    {
-      date: '2023年8月',
-      title: '同棲開始',
-      description: '一緒に住み始めました。料理を作ったり、掃除をしたり、日常の小さな幸せを共有するようになりました。',
-      image: '/images/love-story/S__35577874.jpg',
-      side: 'right'
-    },
-    {
-      date: '2023年12月',
-      title: '1周年記念',
-      description: '付き合って1年の記念日。お互いに手紙を書いて交換しました。改めてお互いの気持ちを確認できた大切な日でした。',
-      image: '/images/love-story/S__35577874.jpg',
-      side: 'left'
-    },
-    {
-      date: '2024年3月',
-      title: 'プロポーズ',
-      description: '思い出の美術館で、こっそりと準備していた指輪でプロポーズしました。涙ながらに「はい」と言ってくれた瞬間は一生忘れません。',
-      image: '/images/love-story/S__35577874.jpg',
-      side: 'right'
-    },
-    {
-      date: '2024年6月',
-      title: '両家顔合わせ',
-      description: 'お互いの家族と初めて会いました。緊張していましたが、両方の家族ともとても温かく迎えてくれて、安心しました。',
-      image: '/images/love-story/S__35577874.jpg',
-      side: 'left'
-    },
-    {
-      date: '2024年9月',
-      title: '前撮り撮影',
-      description: '結婚式の前撮りをしました。ドレス姿を初めて見た時の感動は今でも忘れられません。',
-      image: '/images/love-story/S__35577874.jpg',
-      side: 'right'
-    },
-    {
-      date: '2024年12月',
-      title: '結婚式当日',
-      description: '今日という特別な日を、大切な皆様と一緒に迎えることができました。これからもよろしくお願いします。',
-      image: '/images/love-story/S__35577874.jpg',
-      side: 'left'
+      year: '2025',
+      events: [
+        {
+          date: '12月',
+          title: '結婚式当日',
+          description: '今日という特別な日を、大切な皆様と一緒に迎えることができました。これからもよろしくお願いします。',
+          image: '/images/love-story/S__35577874.jpg'
+        }
+      ]
     }
   ];
 
@@ -111,60 +125,81 @@ export default function LoveStoryPage() {
 
         {/* Timeline */}
         <div className="relative">
-          {/* Vertical Line - Right edge for mobile, center for desktop */}
-          <div className="absolute right-4 md:left-1/2 md:transform md:-translate-x-1/2 w-0.5 bg-sage/30 h-full" />
-
-          <div className="space-y-12">
-            {timelineEvents.map((event, index) => (
+          {timelineData.map((yearGroup, yearIndex) => (
+            <div key={yearGroup.year} className="mb-16">
+              {/* Year Header */}
               <motion.div
-                key={index}
-                initial={{ opacity: 0, x: -50 }}
+                initial={{ opacity: 0, x: -30 }}
                 whileInView={{ opacity: 1, x: 0 }}
-                transition={{ duration: 0.6, delay: index * 0.1 }}
-                className={`relative flex items-center md:${
-                  event.side === 'left' ? 'flex-row-reverse' : 'flex-row'
-                }`}
+                transition={{ duration: 0.6 }}
+                className="sticky top-16 z-30 bg-gradient-to-br from-cream via-white to-secondary backdrop-blur-md pb-4 mb-8 pt-4"
               >
-                {/* Timeline Dot - Right edge for mobile, center for desktop */}
-                <div className="absolute right-4 md:left-1/2 transform -translate-x-1/2 md:transform md:-translate-x-1/2 w-4 h-4 bg-sage rounded-full border-4 border-white shadow-lg z-10" />
-
-                {/* Content */}
-                <div className={`w-full pr-12 md:w-5/12 md:pr-0 ${event.side === 'left' ? 'md:pr-8' : 'md:pl-8'}`}>
-                  <div className="bg-transparent p-3 md:p-6">
-                    {event.image && (
-                      <div className="relative h-24 md:h-32 w-24 md:w-32 rounded-2xl overflow-hidden mx-auto mb-3 md:mb-4">
-                        <Image
-                          src={event.image}
-                          alt={event.title}
-                          fill
-                          className="object-cover"
-                        />
-                      </div>
-                    )}
-                    
-                    <div className="text-center">
-                      <div className="inline-flex items-center justify-center px-2 py-1 md:px-3 md:py-1 bg-sage/10 rounded-full mb-2 md:mb-3">
-                        <span className="text-sage font-medium text-xs">
-                          {event.date}
-                        </span>
-                      </div>
-                      
-                      <h3 className="font-serif text-sm md:text-lg font-medium text-accent mb-2 md:mb-3 whitespace-pre-line leading-tight">
-                        {event.title}
-                      </h3>
-                      
-                      <p className="text-accent/80 text-xs md:text-sm leading-relaxed whitespace-pre-line">
-                        {event.description}
-                      </p>
-                    </div>
+                <div className="flex items-center">
+                  <div className="w-12 h-12 bg-sage rounded-full flex items-center justify-center mr-6 shadow-md">
+                    <span className="text-white font-bold text-lg">{yearGroup.year}</span>
                   </div>
                 </div>
-
-                {/* Empty space for the other side - only on desktop */}
-                <div className="hidden md:block md:w-5/12" />
               </motion.div>
-            ))}
-          </div>
+
+              {/* Events for this year */}
+              <div className="relative pl-6">
+                {/* Vertical line for events */}
+                <div className="absolute left-12 top-0 w-0.5 bg-sage/20 h-full" />
+                
+                <div className="space-y-8">
+                  {yearGroup.events.map((event, eventIndex) => (
+                    <motion.div
+                      key={eventIndex}
+                      initial={{ opacity: 0, x: -30 }}
+                      whileInView={{ opacity: 1, x: 0 }}
+                      transition={{ duration: 0.6, delay: eventIndex * 0.1 }}
+                      className="relative flex items-start"
+                    >
+                      {/* Month Label - Above content on mobile, Left on desktop */}
+                      <div className="absolute left-12 -top-8 md:left-0 md:top-4 transform md:-translate-x-full md:pr-4">
+                        <div className="bg-sage/10 px-3 py-1 rounded-full">
+                          <span className="text-sage font-medium text-sm whitespace-nowrap">
+                            {event.date}
+                          </span>
+                        </div>
+                      </div>
+
+                      {/* Timeline Dot */}
+                      <div className="absolute left-6 w-3 h-3 bg-sage rounded-full border-2 border-white shadow-md z-10 transform -translate-x-1/2" />
+
+                      {/* Content */}
+                      <div className="ml-12 bg-transparent p-6 flex-1">
+                        <div className="flex flex-col md:flex-row md:items-start gap-4">
+                          {/* Image */}
+                          {event.image && (
+                            <div className="relative h-32 w-32 rounded-xl overflow-hidden mx-auto md:mx-0 flex-shrink-0">
+                              <Image
+                                src={event.image}
+                                alt={event.title}
+                                fill
+                                className="object-cover"
+                              />
+                            </div>
+                          )}
+                          
+                          {/* Text Content */}
+                          <div className="flex-1 text-center md:text-left">
+                            <h3 className="font-serif text-lg md:text-xl font-medium text-accent mb-3 whitespace-pre-line leading-tight">
+                              {event.title}
+                            </h3>
+                            
+                            <p className="text-accent/80 text-sm leading-relaxed whitespace-pre-line">
+                              {event.description}
+                            </p>
+                          </div>
+                        </div>
+                      </div>
+                    </motion.div>
+                  ))}
+                </div>
+              </div>
+            </div>
+          ))}
         </div>
 
         {/* Footer */}
