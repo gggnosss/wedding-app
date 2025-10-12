@@ -96,23 +96,13 @@ export default function Home() {
               </p>
             </motion.div>
 
-            <motion.div
-              initial={{ opacity: 0, y: 20 }}
-              animate={{ opacity: 1, y: 0 }}
-              transition={{ duration: 0.8, delay: 0.7 }}
-              className="mb-16"
-            >
-              <p className="font-serif text-3xl md:text-4xl text-white/95 font-light">
-                HAYATO & ERIKO
-              </p>
-            </motion.div>
           </motion.div>
           
           <motion.div
             initial={{ opacity: 0 }}
             animate={{ opacity: 1 }}
             transition={{ duration: 0.8, delay: 0.9 }}
-            className="absolute bottom-8 left-1/2 transform -translate-x-1/2"
+            className="absolute bottom-4 left-1/2 transform -translate-x-1/2"
           >
             <ArrowDown className="w-6 h-6 text-white animate-bounce" />
           </motion.div>
