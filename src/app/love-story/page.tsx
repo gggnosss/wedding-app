@@ -186,7 +186,7 @@ export default function LoveStoryPage() {
                         <div className="flex flex-col md:flex-row md:items-start gap-4">
                           {/* Image */}
                           {event.image && (
-                            <div className="relative h-32 w-32 rounded-xl overflow-hidden mx-auto md:mx-0 flex-shrink-0">
+                            <div className="relative h-32 w-32 rounded-xl overflow-hidden flex-shrink-0">
                               <Image
                                 src={event.image}
                                 alt={event.title}
