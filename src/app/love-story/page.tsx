@@ -146,8 +146,7 @@ export default function LoveStoryPage() {
                 initial={{ opacity: 0, x: -30 }}
                 whileInView={{ opacity: 1, x: 0 }}
                 transition={{ duration: 0.6 }}
-                className="sticky top-16 z-30 bg-transparent pb-4 mb-8 pt-4"
-                style={{ marginLeft: '-48px' }}
+                className="sticky top-16 z-30 bg-transparent pb-4 mb-8 pt-4 ml-0 md:-ml-12"
               >
                 <div className="flex items-center">
                   <div className="w-12 h-12 bg-sage rounded-full flex items-center justify-center mr-6 shadow-md">
