@@ -1,7 +1,7 @@
 'use client';
 
 import { motion } from 'framer-motion';
-import { Crown, User } from 'lucide-react';
+import { User } from 'lucide-react';
 import Image from 'next/image';
 import { useState } from 'react';
 
