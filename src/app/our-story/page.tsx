@@ -16,7 +16,7 @@ interface YearGroup {
   events: TimelineEvent[];
 }
 
-export default function LoveStoryPage() {
+export default function OurStoryPage() {
   const timelineData: YearGroup[] = [
     {
       year: '2022',
@@ -30,7 +30,7 @@ export default function LoveStoryPage() {
         {
           date: '9月',
           title: '❤️交際スタート',
-          description: 'いつもお酒を飲んでばかりだったので、\n告白ができなかった新郎。\nいざ新婦をドライブに誘うも告白しきれず。\n痺れを切らした新婦のセリフ\n「今日告白してくれると思ったのに〜〜〜！」',
+          description: 'いつもお酒を飲んでばかりで、\n告白ができなかった新郎。\nいざドライブに誘うも告白しきれず。\n痺れを切らした新婦のセリフ\n「今日告白してくれると思ったのに〜〜〜！」',
           image: '/images/love-story/交際スタート.jpeg'
         },
         {
@@ -53,7 +53,7 @@ export default function LoveStoryPage() {
         {
           date: '11月',
           title: '🏠同棲開始',
-          description: '急遽家を出なくてはならなくなった新婦\n新郎が住んでる浅草の家へ、ヘルプミー！\nそのまま一緒に住み始める。',
+          description: 'ある日家を失った新婦。\n新郎が住んでる浅草の家へ、\nヘルプミー！！！\nそのまま一緒に住み始める。',
           image: '/images/love-story/同棲開始.jpeg'
         }
       ]
@@ -64,19 +64,19 @@ export default function LoveStoryPage() {
         {
           date: '5月',
           title: '🎨毎回行ってるデザフェス',
-          description: 'ハンドメイドの祭典であるデザフェスが\n大好きな新婦に引っ張られるうちに、\n新郎もハンドメイド作品にハマる。\n家にはデザフェスで購入された、\n謎な怪獣たちがたくさん飾られている。',
+          description: '新婦が大好きな、\nハンドメイドの祭典デザフェス。\n一緒に行くうちに\n新郎もハンドメイド作品にハマる。\n家にはデザフェスで購入された、\n謎な怪獣たちが生息している。',
           image: '/images/love-story/付き合ってから毎回行ってるデザフェス.jpeg'
         },
         {
           date: '10月',
           title: '🏠引っ越し',
-          description: '不動産屋さんから新婦との関係性を\n「婚約者ですか？」と尋ねられた新郎。\n思わず「はい」と言い、\n不動産屋にてフライングプロポーズをする。\nお気に入りのぬいぐるみたち、5体と2人の\n計7名の生活が始まる。',
+          description: '不動産屋さんから新婦との関係性を\n「婚約者ですか？」と尋ねられ。\n新郎、思わず「はい」と答える。\n不動産屋にてまさかのフライングプロポーズ。\nお気に入りのぬいぐるみたち、\n5体と2人の計7名の生活が始まる。',
           image: '/images/love-story/引っ越し.jpeg'
         },
         {
           date: '12月',
           title: '💍プロポーズ',
-          description: '家にてクリスマスパーティーをし、\n最後にケーキを切ろうとした新婦の手を止め\n別室にて新婦がプレゼントしたセーターに\n着替えた新郎によるプロポーズ。\n時差で、10分後突然新婦爆泣き\n油断してプロポーズの瞬間に\n意味わからない服装をしているのは\n新婦の一生の後悔である。',
+          description: '自宅にてクリスマスケーキを切ろうとした新婦の手を止め\n別室にて新婦がプレゼントしたセーターに着替えた新郎による、\n渾身のプロポーズ。\nなぜか10分後突然新婦爆泣き。\n油断してプロポーズの瞬間に、\n意味わからない服装をしているのは\n新婦の一生の後悔である。',
           image: '/images/love-story/プロポーズ.jpeg'
         }
       ]
@@ -93,7 +93,7 @@ export default function LoveStoryPage() {
         {
           date: '9月',
           title: '🇹🇷新婚旅行inトルコ',
-          description: '「カッパドキアの気球が見たい！」\nという新婦の願いからトルコへ飛び立つ。\n9泊10日のトルコ旅で\n2人の絆はより強固なものとなったか？！',
+          description: '「カッパドキアの気球が見たい！」\nという新婦の願いから、\nトルコへ飛び立つ。\n9泊10日のトルコ旅で\n2人の絆はより強固なものとなったか？！',
           image: '/images/love-story/新婚旅行inトルコ.jpeg'
         }
       ]
@@ -128,7 +128,7 @@ export default function LoveStoryPage() {
             <Heart className="w-8 h-8 text-sage" />
           </div>
           <h1 className="font-serif text-3xl md:text-4xl font-light text-accent mb-4">
-            Love Story
+            Our Story
           </h1>
           <div className="w-16 h-0.5 bg-sage mx-auto mb-6" />
           <p className="text-lg text-accent/80 max-w-2xl mx-auto">
@@ -223,10 +223,7 @@ export default function LoveStoryPage() {
           transition={{ duration: 0.6, delay: 0.8 }}
           className="text-center mt-20"
         >
-          <div className="bg-secondary rounded-3xl p-8 md:p-12">
-            <div className="inline-flex items-center justify-center w-16 h-16 bg-sage/20 rounded-full mb-6">
-              <Heart className="w-8 h-8 text-sage" />
-            </div>
+          <div className="bg-transparent p-8 md:p-12">
             <h2 className="font-serif text-2xl md:text-3xl font-light text-accent mb-6">
               これからも一緒に
             </h2>

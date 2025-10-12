@@ -13,7 +13,7 @@ export default function Navigation() {
     { href: '/menu', label: 'Menu', icon: Utensils },
     { href: '/seating', label: 'Seat Map', icon: Users },
     { href: '/about', label: 'About Us', icon: Crown },
-    { href: '/love-story', label: 'Love Story', icon: Heart },
+    { href: '/our-story', label: 'Our Story', icon: Heart },
   ];
 
   return (

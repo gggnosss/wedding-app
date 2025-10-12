@@ -32,8 +32,8 @@ export default function Home() {
       position: 'bottom-left'
     },
     {
-      href: '/love-story',
-      title: 'Love Story',
+      href: '/our-story',
+      title: 'Our Story',
       subtitle: 'ラブストーリー', 
       icon: Heart,
       color: 'bg-sage/80',
