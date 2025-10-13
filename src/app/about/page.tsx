@@ -92,7 +92,7 @@ export default function AboutPage() {
         </div>
 
         {/* Profile Images */}
-        <div className="relative z-10 px-4 py-4 space-y-2">
+        <div className="relative z-10">
           {currentProfile.images.map((imageSrc, index) => (
             <div key={index} className="relative w-full h-screen">
               <Image
