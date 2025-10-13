@@ -1,5 +1,6 @@
 'use client';
 
+import { motion } from 'framer-motion';
 import Image from 'next/image';
 import { useState } from 'react';
 
@@ -36,13 +37,20 @@ export default function AboutPage() {
     <div className="min-h-screen">
       {/* Section 1: Header */}
       <div className="h-40 bg-white/20 backdrop-blur-sm flex flex-col justify-center items-center px-4 pt-8">
-        <h1 className="font-eyesome-script text-4xl md:text-5xl font-normal text-accent mb-4">
-          About Us
-        </h1>
-        <div className="w-16 h-0.5 bg-sage mx-auto mb-6" />
-        <p className="text-lg text-accent/80 max-w-2xl mx-auto text-center">
-          新郎新婦のプロフィールをご紹介します
-        </p>
+        <motion.div
+          initial={{ opacity: 0, y: 30 }}
+          animate={{ opacity: 1, y: 0 }}
+          transition={{ duration: 0.8 }}
+          className="text-center"
+        >
+          <h1 className="font-eyesome-script text-4xl md:text-5xl font-normal text-accent mb-4">
+            About Us
+          </h1>
+          <div className="w-16 h-0.5 bg-sage mx-auto mb-6" />
+          <p className="text-lg text-accent/80 max-w-2xl mx-auto">
+            新郎新婦のプロフィールをご紹介します
+          </p>
+        </motion.div>
       </div>
 
       {/* Section 2: Profile Selector */}
@@ -84,7 +92,7 @@ export default function AboutPage() {
         </div>
 
         {/* Profile Images */}
-        <div className="relative z-10 px-4 py-8 space-y-8">
+        <div className="relative z-10 px-4 py-4 space-y-2">
           {currentProfile.images.map((imageSrc, index) => (
             <div key={index} className="relative w-full h-screen">
               <Image

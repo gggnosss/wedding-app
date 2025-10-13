@@ -65,12 +65,28 @@ export default function MenuPage() {
   return (
     <div className="min-h-screen bg-gray-100">
       <div className="w-full">
+        {/* Header */}
+        <motion.div
+          initial={{ opacity: 0, y: 30 }}
+          animate={{ opacity: 1, y: 0 }}
+          transition={{ duration: 0.8 }}
+          className="text-center py-16"
+        >
+          <h1 className="font-eyesome-script text-4xl md:text-5xl font-normal text-accent mb-4">
+            Course Menu
+          </h1>
+          <div className="w-16 h-0.5 bg-sage mx-auto mb-6" />
+          <p className="text-lg text-accent/80 max-w-2xl mx-auto">
+            心を込めて選んだお料理とお飲み物をご紹介します
+          </p>
+        </motion.div>
+
         {/* Menu Carousel */}
         <motion.div
           initial={{ opacity: 0, y: 20 }}
           animate={{ opacity: 1, y: 0 }}
-          transition={{ duration: 0.8 }}
-          className="pt-16"
+          transition={{ duration: 0.8, delay: 0.2 }}
+          className="pb-16"
         >
           <div className="w-full max-w-4xl mx-auto relative">
             <div 
