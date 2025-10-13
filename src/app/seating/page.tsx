@@ -105,10 +105,10 @@ export default function SeatingPage() {
     // テーブルF
     { id: 'F1', name: '渡邊　拓樹　様',   nameEn: 'Hiroki Watanabe',   relationship: '新郎友人', table: 'F', avatar: '/images/seating/guest-1.png', description: '麻布' },
     // { id: 'F2', name: '渋谷　暁　様',     nameEn: 'Satoshi Shibuya',   relationship: '新郎友人', table: 'F', avatar: '/images/seating/guest-2.png', description: '麻布' },
+    { id: 'F4', name: '御代田　太一　様', nameEn: 'Taichi Miyoda',     relationship: '新郎友人', table: 'F', avatar: '/images/seating/guest-4.png', description: '麻布' },
     { id: 'F6', name: '小林　弘明　様',   nameEn: 'Hiroaki Kobayashi', relationship: '新郎友人', table: 'F', avatar: '/images/seating/guest-6.png', description: '麻布' },
     { id: 'F3', name: '栗木　春綱　様',   nameEn: 'Harutsuna Kuriki',  relationship: '新郎友人', table: 'F', avatar: '/images/seating/guest-3.png', description: '麻布' },
     { id: 'F5', name: '寄木　勝理　様',   nameEn: 'Masataka Yoriki',   relationship: '新郎友人', table: 'F', avatar: '/images/seating/guest-5.png', description: '麻布' },
-    { id: 'F4', name: '御代田　太一　様', nameEn: 'Taichi Miyoda',     relationship: '新郎友人', table: 'F', avatar: '/images/seating/guest-4.png', description: '麻布' },
 
     // テーブルG
     { id: 'G2', name: '山下　樹　様',     nameEn: 'Tatsuki Yamashita',  relationship: '新郎友人', table: 'G', avatar: '/images/seating/guest-6.png', description: '麻布' },
