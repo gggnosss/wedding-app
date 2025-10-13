@@ -5,9 +5,6 @@ import { useState } from 'react';
 
 export default function AboutPage() {
   const [activeProfile, setActiveProfile] = useState<'groom' | 'bride'>('groom');
-  const [currentImageIndex, setCurrentImageIndex] = useState(0);
-  const [touchStartX, setTouchStartX] = useState(0);
-  const [touchEndX, setTouchEndX] = useState(0);
 
   const groomProfile = {
     name: 'Hayato',
@@ -35,110 +32,68 @@ export default function AboutPage() {
 
   const currentProfile = activeProfile === 'groom' ? groomProfile : brideProfile;
 
-  const nextImage = () => {
-    setCurrentImageIndex((prev) => (prev + 1) % currentProfile.images.length);
-  };
-
-  const prevImage = () => {
-    setCurrentImageIndex((prev) => (prev - 1 + currentProfile.images.length) % currentProfile.images.length);
-  };
-
-  const handleTouchStart = (e: React.TouchEvent) => {
-    setTouchStartX(e.targetTouches[0].clientX);
-  };
-
-  const handleTouchMove = (e: React.TouchEvent) => {
-    setTouchEndX(e.targetTouches[0].clientX);
-  };
-
-  const handleTouchEnd = () => {
-    if (!touchStartX || !touchEndX) return;
-    
-    const distance = touchStartX - touchEndX;
-    const isLeftSwipe = distance > 50;
-    const isRightSwipe = distance < -50;
-
-    if (isLeftSwipe) {
-      nextImage();
-    } else if (isRightSwipe) {
-      prevImage();
-    }
-  };
-
-  // Reset image index when switching profiles
-  const handleProfileSwitch = (profile: 'groom' | 'bride') => {
-    setActiveProfile(profile);
-    setCurrentImageIndex(0);
-  };
-
   return (
-    <div className="min-h-screen relative">
-      {/* Background Image */}
-      <div className="fixed inset-0 z-0">
-        <Image
-          src="/images/about/background.jpg"
-          alt="About Us Background"
-          fill
-          className="object-cover"
-        />
+    <div className="min-h-screen">
+      {/* Section 1: Header */}
+      <div className="h-40 bg-white/20 backdrop-blur-sm flex flex-col justify-center items-center px-4 pt-8">
+        <h1 className="font-eyesome-script text-4xl md:text-5xl font-normal text-accent mb-4">
+          About Us
+        </h1>
+        <div className="w-16 h-0.5 bg-sage mx-auto mb-6" />
+        <p className="text-lg text-accent/80 max-w-2xl mx-auto text-center">
+          新郎新婦のプロフィールをご紹介します
+        </p>
       </div>
 
-      {/* Profile Selector - Fixed at top */}
-      <div className="fixed top-16 left-0 right-0 z-30 px-6">
-        <div className="flex bg-white/90 backdrop-blur-sm rounded-full p-2 shadow-lg max-w-sm mx-auto">
-            <button
-              onClick={() => handleProfileSwitch('groom')}
-              className={`flex-1 py-2 px-4 rounded-full font-medium text-sm transition-all duration-300 ${
-                activeProfile === 'groom'
-                  ? 'bg-sage text-white shadow-md'
-                  : 'text-accent hover:bg-gray-50'
-              }`}
-            >
-              新郎 Hayato
-            </button>
-            <button
-              onClick={() => handleProfileSwitch('bride')}
-              className={`flex-1 py-2 px-4 rounded-full font-medium text-sm transition-all duration-300 ${
-                activeProfile === 'bride'
-                  ? 'bg-sage text-white shadow-md'
-                  : 'text-accent hover:bg-gray-50'
-              }`}
-            >
-              新婦 Eriko
-            </button>
-          </div>
+      {/* Section 2: Profile Selector */}
+      <div className="sticky top-16 z-20 h-20 bg-white/90 backdrop-blur-sm flex items-center justify-center px-6">
+        <div className="flex bg-gray-50 rounded-full p-2 shadow-md max-w-sm w-full">
+          <button
+            onClick={() => setActiveProfile('groom')}
+            className={`flex-1 py-2 px-4 rounded-full font-medium text-sm transition-all duration-300 ${
+              activeProfile === 'groom'
+                ? 'bg-sage text-white shadow-md'
+                : 'text-accent hover:bg-gray-100'
+            }`}
+          >
+            新郎 Hayato
+          </button>
+          <button
+            onClick={() => setActiveProfile('bride')}
+            className={`flex-1 py-2 px-4 rounded-full font-medium text-sm transition-all duration-300 ${
+              activeProfile === 'bride'
+                ? 'bg-sage text-white shadow-md'
+                : 'text-accent hover:bg-gray-100'
+            }`}
+          >
+            新婦 Eriko
+          </button>
+        </div>
       </div>
 
-      {/* Full Screen Image */}
-      <div 
-        className="fixed top-24 bottom-16 left-0 right-0 z-20 cursor-pointer"
-        onClick={nextImage}
-        onTouchStart={handleTouchStart}
-        onTouchMove={handleTouchMove}
-        onTouchEnd={handleTouchEnd}
-      >
-        <Image
-          src={currentProfile.images[currentImageIndex]}
-          alt={`${currentProfile.name}の画像 ${currentImageIndex + 1}`}
-          fill
-          className="object-contain transition-opacity duration-500"
-        />
-        
-        {/* Navigation Dots - Fixed at bottom */}
-        <div className="absolute bottom-4 left-1/2 transform -translate-x-1/2 flex space-x-2">
-          {currentProfile.images.map((_, index) => (
-            <button
-              key={index}
-              onClick={(e) => {
-                e.stopPropagation();
-                setCurrentImageIndex(index);
-              }}
-              className={`w-3 h-3 rounded-full transition-all duration-300 ${
-                index === currentImageIndex
-                  ? 'bg-white scale-125'
-                  : 'bg-white/50'
-              }`}
-            />
+      {/* Section 3: Background + Profile Images */}
+      <div className="relative min-h-screen">
+        {/* Background Image */}
+        <div className="absolute inset-0 z-0">
+          <Image
+            src="/images/about/background.jpg"
+            alt="About Us Background"
+            fill
+            className="object-cover"
+          />
+        </div>
+
+        {/* Profile Images */}
+        <div className="relative z-10 px-4 py-8 space-y-8">
+          {currentProfile.images.map((imageSrc, index) => (
+            <div key={index} className="relative w-full h-screen">
+              <Image
+                src={imageSrc}
+                alt={`${currentProfile.name}の画像 ${index + 1}`}
+                fill
+                className="object-contain"
+              />
+            </div>
           ))}
         </div>
       </div>
