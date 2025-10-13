@@ -77,7 +77,7 @@ export default function MenuPage() {
           </h1>
           <div className="w-16 h-0.5 bg-sage mx-auto mb-6" />
           <p className="text-lg text-accent/80 max-w-2xl mx-auto">
-            心を込めて選んだお料理とお飲み物をご紹介します
+            心を込めて選んだ<br />お料理とお飲み物をご紹介します
           </p>
         </motion.div>
 
