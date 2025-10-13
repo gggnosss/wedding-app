@@ -92,16 +92,17 @@ export default function AboutPage() {
         </div>
 
         {/* Profile Images */}
-        <div className="relative z-10 -space-y-1">
+        <div className="relative z-10 flex flex-col">
           {currentProfile.images.map((imageSrc, index) => (
-            <div key={index} className="relative w-full h-screen">
-              <Image
-                src={imageSrc}
-                alt={`${currentProfile.name}の画像 ${index + 1}`}
-                fill
-                className="object-contain"
-              />
-            </div>
+            <Image
+              key={index}
+              src={imageSrc}
+              alt={`${currentProfile.name}の画像 ${index + 1}`}
+              width={800}
+              height={600}
+              className="w-full h-auto object-cover block"
+              style={{ display: 'block', marginTop: index === 0 ? '0' : '-1px' }}
+            />
           ))}
         </div>
       </div>
